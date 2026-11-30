@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:36:25+09:00",
+ "updated": "2026-11-30T12:17:45+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,30 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "e9e036791384",
+   "title": "여수산단 재편 지연에 협력업체·노동자 ‘시름시름’",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ITmdsZjZsUFVEa2JySXdVMWtwMGptTFBuRDJmbUJFNU5MWVhDRDkzellFZmlhVUEtLU01LUZvQ3ZMTUJmbEJfT2FVUU15NnkyRmtMdzJxTTgyc2xHRVpsczJCbS03cGw4?oc=5",
+   "source": "남해안신문",
+   "published": "2026-11-30T09:48:23+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-11-30T12:17:45+09:00"
+  },
+  {
+   "id": "801415f6ef5d",
+   "title": "여수시·울산시, 석유화학 국가산단 재난 예방 공동 대응 나선다",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYjNGaDJ4c3lfbk94b1M0a2xRekFGVkJMOWhYbXdLcVg2a0pOZ1dVWWdxX1hxUE9nUGpFSEdtcjhvT1BlcHZPeXZRelBqa2Zuck5ET3hWZUdPWTlYQnlJbUoyQUs?oc=5",
+   "source": "매일일보",
+   "published": "2026-11-30T08:42:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-11-30T12:17:45+09:00"
+  },
   {
    "id": "d7a24e54c052",
    "title": "세계 첫 ‘TC2C’ 상업 적용… 샤힌 프로젝트 준공",
@@ -87,6 +111,18 @@
     "온산국가산업단지"
    ],
    "collected": "2026-11-29T20:43:49+09:00"
+  },
+  {
+   "id": "5df4c7aca28e",
+   "title": "'DL회장 갑질 논란' 방아쇠 당긴 9조 프로젝트",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rMy1PS1MtVk45dHNvbmFCRndMZWJWZnlFSHg4WHU5M2t3amgyVXVSZ25vSzZwbEcxVHVmNDdxTmJyWnl6cUxkNkFWMmI2UHFsVWo2SmJPWGhGZG9HalA2WjFlT2kzWmRfb1A3cF9BamxKajVwb1ZmSjFzZDQ3bDTSAXNBVV95cUxPcEhDNE1XWk4zVGhaeUNFOXRnQUZrZTQzd3dpVHJUME1JMjFkN2ItMmU5V3IxaFVabTM2WVdvOUtUMjRhbThJTTZsNHctZm5jSlJyVy04M3JJOUVkckUyTkZhMHpnRl81WmsyXzlpbnVjUlhr?oc=5",
+   "source": "땅집고",
+   "published": "2026-11-29T11:46:42+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-11-30T12:17:45+09:00"
   },
   {
    "id": "41524ca7d60b",
@@ -220,6 +256,18 @@
     "여수국가산단"
    ],
    "collected": "2026-11-26T21:08:15+09:00"
+  },
+  {
+   "id": "199e59e722b8",
+   "title": "대통령이 첫 삽 뜬 9조 ‘샤힌’…준공식엔 주요인사 줄줄이 불참",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwZkVDbEdtdlBLNnB2RWxGY3ZIMHlnV0xEcTlERzVwdGRmUGw1amNVTWVXdnpJczdhQkMtbmhTbU92LXk2NW1Wc2VYYkttWDItdnfSAVNBVV95cUxQZl9zcDJhUE1wZlhkNk5zUE9YVXJpQ0lIV0ZxY2IzOGtpNWFaZ00yV2EyUTFuUDlLLUdKQXFSVlRvLS1BSEJNaWtfWl9oeVFSZkdKYw?oc=5",
+   "source": "서울경제",
+   "published": "2026-11-26T14:37:30+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-11-30T12:17:45+09:00"
   },
   {
    "id": "09d565c2e9b7",
@@ -666,6 +714,18 @@
     "온산국가산업단지"
    ],
    "collected": "2026-11-25T21:28:04+09:00"
+  },
+  {
+   "id": "7fe6ed51366b",
+   "title": "삼성SDI, 울산사업장 온실가스 年 5,000톤 감축…녹색경영 우수기업 대상",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpNFJHYW5DSnRLWWlFZU0xRnFZV09uNUZiby10ZzlsMnhSUXo3WHVLb3IxbmszWmxhbmN4V2FyNE1QaHFHVDdCWUE4dzV0bkhLQzlCeDRya3BUTzhvUHJHZkUxVDYzQWhiV1E?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "published": "2026-11-25T13:39:16+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-11-30T12:17:45+09:00"
   },
   {
    "id": "5890082f41f0",

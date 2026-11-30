@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:16:36+09:00",
+ "updated": "2026-12-01T07:17:19+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,42 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "9960274a98d8",
+   "title": "울산 내와리 불법성토, 마침내 걷어낸다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NYzBla3lQUHEteXcwRl9FZVd0WDJMcHp3MEZ3WmRyRkFTWFBKQnBuNDFqZTdaX25BanZVNUdXZXpRcHFjXy1BLXpiOUlGUXdsWFZUZS1xWXpLd3h0SEo2Qlo2a2pGeGNfYS1VNw?oc=5",
+   "source": "경상일보",
+   "published": "2026-12-01T00:36:33+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
+  },
+  {
+   "id": "25156be34b74",
+   "title": "울산 울주군 내와리·복안리 성토 폐기물 행정대집행불법 매립 공론화 214일만에 첫 반출",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lN0RXNFRCTFlPSXNmSzFycngyM3FkUjBPZ0hBcVl0QVlYNkRPZXQybXdaQnpTQWVXbXR6TE50QklwaFZ0bjJjNlpWV3daWkZ3OFVfb2tRZzZ6anhPOGRKTWFzeWUzZmFhTE1XV01R?oc=5",
+   "source": "울산신문",
+   "published": "2026-11-30T20:15:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
+  },
+  {
+   "id": "ae128a7d174c",
+   "title": "[포토] 울산 울주군 농지 불법매립 폐기물 처리 행정대집행",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85ZUpLT2tTQVhkVDVlVGNwMUVnM09xYTYyMlBZWkRtajVxN3E5blc3N2xFSUhTejlTOUxnM09VaVJaRWRpemtkeGRFLTk1VnJLaElJeHhNcTZVcnN2OGpNLVRhUUVJLWZ2YnVWMg?oc=5",
+   "source": "파이낸스투데이",
+   "published": "2026-11-30T17:19:16+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
+  },
   {
    "id": "ad029e863e86",
    "title": "산단공, ‘여수 Petro-Chem AX 컨퍼런스’ 성료…여수산단 석화 위기 ‘AI 전환’서 찾아",
@@ -294,6 +330,18 @@
    "collected": "2026-11-26T13:04:01+09:00"
   },
   {
+   "id": "e13dd12f53d5",
+   "title": "이수현 울산 남구의원, 환경정보 공개 확대·폐기물 처리체계 개선 제언",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOX3l4UHZNdDlzUVM4NkMybzlzendfRTdDTFBWUDRxNm9kZ1J5MVlkTXRvekhKZHU4ZTg1MVFRc29FR2hLMVZ0MG14SkZjZXoxeWRLLUFBVHgyS1FORFJPTHozYl9nczF6Z3hIVUEwU3I?oc=5",
+   "source": "울산종합일보",
+   "published": "2026-11-26T10:15:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
+  },
+  {
    "id": "6da4783621b8",
    "title": "현대엔지니어링, 용인·호남 발전사업 2조2840억원 수주…우선협상 두 달 만에 본계약",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRekJVbWRzN2Ezc3l3YVVXLVpiUmc4bHZ5ekZ6MndWYkVZMHkybmhsYmpySHgybzJKNVFEMEVtRXd3YWdKOTc1NGc2NmdRSnBTdXMtRXIwQ1NfSmcyYWxGV0dQV3dKLURiV1E?oc=5",
@@ -304,6 +352,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-11-27T03:55:31+09:00"
+  },
+  {
+   "id": "812345d091a8",
+   "title": "“자원순환·탄소감축 성과”..삼성SDI 울산사업장, ‘녹색경영 우수기업’ 대상 영예",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WE1RUUJqTGtra0NVWXhiRXBzb3pGdUZVc1gtbXVaMlJsWHVXWmRnbHJmUHVjUXBsUDRoVFl2ZE1vUG1sSkRPYjlNQXFDQUlaa0RQQ25HQlk3OUkyTHNvQlpnRzJSbEpiSWRkR2F5OC1LU1lScVE?oc=5",
+   "source": "데일리카",
+   "published": "2026-11-26T08:50:49+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
   },
   {
    "id": "4813457b68fc",
@@ -485,6 +545,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-11-25T21:28:04+09:00"
+  },
+  {
+   "id": "962ac70a6533",
+   "title": "현대제철, 발달장애 예술인 일터 '올모파주'에 투자... 삼성SDI 울산사업장, 녹색경영 대상 외 [시경Today-소재·배터리·항공·화학]",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PWHlxbi13bl9IMTRNWURSSXZEMmpYckNlU19zY2VDZU1qeWNZcG5JRTA5d3BhVFY3SEdsNUdOb1djeWVnb0kzOXZfdjAxX0hPT25ZOElqamdzdDdWOE02NG1XYVBqMlFwQjU2OG1jODI?oc=5",
+   "source": "시장경제신문",
+   "published": "2026-11-25T17:25:49+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
   },
   {
    "id": "e2c46d955531",
@@ -848,6 +920,18 @@
    "collected": "2026-11-25T13:50:36+09:00"
   },
   {
+   "id": "847cdf252844",
+   "title": "폐수 90% 다시 쓴 삼성SDI 울산사업장 '2026 녹색경영' 대상",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vd2FGN1duZFAyNktEREtrZ081ZFk2OGdGOXh5dk5xY2ZEQTh1RUxlY1lTSjJaMUduQ1g4bTdhWVB6SEprM2txSUxyd2F3UlVfTE9tSjhsSVZnRkpBdmZyQ2c1R2cxSXfSAWtBVV95cUxPQlhITjVwQjdNZ1YwZlNnWGJpREEydGRYMGN5Mno3dkJJdFVteWQtcnc4Yk0xZXphd2pNLU5qU2JCQmtSUUxNV0pvc0tHZ2h5WXpMZy1RNWV4N0E1VFRJOVJxdVlSb0Mtbmdwcw?oc=5",
+   "source": "이투뉴스",
+   "published": "2026-11-25T11:32:14+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
+  },
+  {
    "id": "832142f366b7",
    "title": "현대엔지니어링, 용인·호남 발전소 잇단 수주…총 2조2840억원 규모 - 머니투데이",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jcWRxUDd3YnVFNFdxbDdpamJjaHVTdHc2NmpmLXVDMkVfXzdzMldDNHlOeHNzeWZiQzEwZE84OXR2OEJoNnNUckdnSjZBYnZUdm9laVFCQkhwQ1NrNTExRWpYRC00NkdMc29oaHppY9IBb0FVX3lxTE5jcWRxUDd3YnVFNFdxbDdpamJjaHVTdHc2NmpmLXVDMkVfXzdzMldDNHlOeHNzeWZiQzEwZE84OXR2OEJoNnNUckdnSjZBYnZUdm9laVFCQkhwQ1NrNTExRWpYRC00NkdMc29oaHppYw?oc=5",
@@ -1074,6 +1158,30 @@
     "울산 사업장폐기물"
    ],
    "collected": "2026-11-28T20:32:58+09:00"
+  },
+  {
+   "id": "f905eed90d42",
+   "title": "삼성SDI 울산사업장, '2026 녹색경영 우수기업' 대상…ESG 성과 인정",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1p1Y21jamV3WkIxWUpDZklzbHFRcXZhZjZ5VnByUW1SN2VocTd2UUpSSWZ6endaeWZ0dTEwY1lpaU9yN3I1T0ptRHFfcmo3NDBBSy1VZUtnd3RabGZ0RmVqVzFpdkVKSTdoM2ZGVW5QSG9sdHRsOG5ZZ1BiUmFXRkRwaTJGUQ?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-11-25T11:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
+  },
+  {
+   "id": "d05305bd405f",
+   "title": "삼성SDI 울산사업장, '녹색경영 우수기업' 대상 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBic0c2ZEZqUTZ1RHpRaFp3Q2M0VnlTdHZrUlRtcy00RVEwQmIwZWVMd0prcUhPRmQ5SUpJWnR0WUNfR19nOW9fQWpBVDVjazF3LTgzWTJmQzZ6LXk0LUxCZFByb1NFeWVOdUo5V9IBckFVX3lxTFB0MUJjYks1SDRXR2V3aTlSTGpLQVdpZlN5OEt0MllyMFN0REotU1JpdG9MWlNpM21rT0UyVlQwTFdJbXBBd2Q1TlU0V1lnLUVxSlJnTGtSYjZwUEFVUHlrRGtjb2NlT0Fra3BreHFkaEgtQQ?oc=5",
+   "source": "머니투데이",
+   "published": "2026-11-25T11:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T07:17:19+09:00"
   },
   {
    "id": "1a310adc81ef",

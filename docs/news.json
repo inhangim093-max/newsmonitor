@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:17:19+09:00",
+ "updated": "2026-12-01T19:38:50+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,42 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "b1d20ac5b68a",
+   "title": "여수산단 공장서 작업자 끼임…경찰 사고 경위 조사",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oX0R5dFA1Z2NQQldWRnBrOTM4UzVjcmxObXRXRlcxNHppT1laclpGUExOWU5hN204UmpLTjZkVjhVMmVZZ08tNzlla3NLQko5MXBR?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-01T17:59:03+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
+   "id": "0def367d5012",
+   "title": "여수산단 공장서 작업자 끼임…경찰 사고 경위 조사 : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxbmlvaXBpcktjdWdjcVN3YWh5NEJtejZaOG42YzFYMC1aal9zdmZEVWZValNmV2MyNDMzRHlZenVlUUp0c2FvMG41aw?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-01T17:43:32+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
+   "id": "18d505517b7f",
+   "title": "“설비 안 줄인 대산 1호처럼”… 울산 산단, ‘통폐합·고부가’ 절충안 찾나",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TVER4SFNUWWhFdkNoYmEweVVhbGhXS2w2TmczVE5rYm9CU1cwWWkxZkFOc2pGeGRFMk1rUXpBMnFPS2RKZ3VYaHY3ZjF1TjRHRWs0NEZQdnRkaVVLVzVzNHFaTGNvR0RseDN5cVo5bEtnUnAt0gF0QVVfeXFMTVNURHhIU1RZaEV2Q2hiYTB5VWFsaFdLbDZOZzNUTmtib0JTVzBZaTFmQU5zakZ4ZEUyTWtRekEycU9LZEpndVhodjdmMXVONEdFazQ0RlB2dGRpVUtXNXM0cVpMY29HRGx4M3lxWjlsS2dScC0?oc=5",
+   "source": "IT조선",
+   "published": "2026-12-01T15:41:01+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
   {
    "id": "9960274a98d8",
    "title": "울산 내와리 불법성토, 마침내 걷어낸다",
@@ -318,6 +354,18 @@
    "collected": "2026-11-30T12:17:45+09:00"
   },
   {
+   "id": "295294b200a9",
+   "title": "9조 프로젝트 샤힌 완성됐지만 공급과잉 석화업계 고민은 가중",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSU5rUkc1NFlTTm1LZnhmQkkyNS12Z0t6RnN4bVhnYnRDZ1FVY0FzTE9QTU1zSjFOMDN6bTB0TUZDRk55Z0JnbG5iMzV2alpCSUR1NUpFZkVTTGF4bEg0bDJrUnJfaGdBWGN2aDJB?oc=5",
+   "source": "중소기업신문",
+   "published": "2026-11-26T10:49:03+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "09d565c2e9b7",
    "title": "여수산단, 고부가 화학산업 생태계 구축 시급",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOVGtIVGhrdUgyWEZSaHdwbFY0d3I1V1c4N1RLNXNUT2RaMlktR05KZS1QYVJhRzFQTklwZERqU3dDQUYyTlVPd0t0bXlhZDRMdm0yOFJLX2RPTi1Oajh2Z0tXcGRuUQ?oc=5",
@@ -342,6 +390,18 @@
    "collected": "2026-12-01T07:17:19+09:00"
   },
   {
+   "id": "59301bcfcf92",
+   "title": "에쓰오일, 9.2조 투입 '샤힌 프로젝트' 완공…내년 상업 가동 돌입",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wUkRyVHdOa0JMYnVZaHVONzQ3Sm9kNHljU0VJcVVHaGhtbnNobFBLOXNYYVBydkhiUHRVazJ1SEgtY05pcmZxMEtXcXM0U3BmN1dNQzJXejJBdXFkQ2plVmFIRFA1M3h2RzlmbdIBcEFVX3lxTE5HUDI2T1ZvTmstSEp4TzVqUHdjVGNKYWRZaXNLelBfS1FrcTlaWEJNSnoxN3lZNXhDZWlfLUludkdrUjUxVGJUdVFvUDZmYWl3d0lHaHAyd2J4aUJiWFBWa1BnT1Bwb0hDOU1acWV4T2M?oc=5",
+   "source": "내외뉴스통신",
+   "published": "2026-11-26T09:50:40+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "6da4783621b8",
    "title": "현대엔지니어링, 용인·호남 발전사업 2조2840억원 수주…우선협상 두 달 만에 본계약",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRekJVbWRzN2Ezc3l3YVVXLVpiUmc4bHZ5ekZ6MndWYkVZMHkybmhsYmpySHgybzJKNVFEMEVtRXd3YWdKOTc1NGc2NmdRSnBTdXMtRXIwQ1NfSmcyYWxGV0dQV3dKLURiV1E?oc=5",
@@ -364,6 +424,18 @@
     "울산 사업장폐기물"
    ],
    "collected": "2026-12-01T07:17:19+09:00"
+  },
+  {
+   "id": "88353ef3419d",
+   "title": "‘9조 샤힌’ 날개 편 에쓰오일…정유 넘어 석화로 사업 확대",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zck9xUmFoU0c3dTNVT0hJbkNiYXY5VGg1eFM4cEZPeG9UZENiZkIzMUNQalUzM09ULWp5Vk1KWUFmbm9IZHprLVVBdU05Nl9jSkR3Y0VfMVdrY2stbnpoODNrRQ?oc=5",
+   "source": "쿠키뉴스",
+   "published": "2026-11-26T05:28:04+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "4813457b68fc",
@@ -414,6 +486,18 @@
    "collected": "2026-11-27T20:57:22+09:00"
   },
   {
+   "id": "7f29060bb099",
+   "title": "에쓰오일, 9조원 ‘샤힌’ 준공…정유·석화 통합체제 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxZnJMNXpvZ1JNeXJrUzJKUDdqWkg5NEdhQ2c2UlB6NmlKZlFZZFZYcW9ucEp3MVpOUS1VUVdnalZUcHdDYzNuMFRpSC1uUVB0Qk9qa3FObXVUQQ?oc=5",
+   "source": "브릿지경제",
+   "published": "2026-11-25T21:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "0afc42127a36",
    "title": "에쓰오일 창립 50주년·샤힌 프로젝트 완공 기념행사정유 넘어 석유화학으로 영역확장 新성장동력 확보",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tVy1fbENXbHlOTlJNdVZVN1dUUmRPcW5KdFhNUURrWDFZLWRBd1M4aHpnSTd3OVQ2bmVETkJDZ2VLNENEUUtncmZFY3h3Ni1ZOEYxZDRsdkJVRVlOa2pFM0p2azZ4YzZDWDZHb2pR?oc=5",
@@ -449,6 +533,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-11-26T04:05:02+09:00"
+  },
+  {
+   "id": "4da63fc30c63",
+   "title": "9조2580억원 샤힌 준공…에쓰오일, 2027년 초 가동 목표",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93RDlZUFJZQjBDanVwb2Y5Rlh3MVJKWlhXejVsc2x5NjRoNlZZZTd5dVdPdzd4ZGtCdnNEVXlNc1U5OTdEMlB4SFVnbXNjVEhBYVBmNDM5d9IBXEFVX3lxTFBBRWVibndXdzAzVTFFb1J2aUJTcWo4eVI2TEh4MGxrQmpva2RyTDNFRlJMVThmZHVjaTF5NkR0LUtDVzJ2TnpuMFczMXFWQWZZUVR4anU0OXFzZFFH?oc=5",
+   "source": "토큰포스트",
+   "published": "2026-11-25T19:03:34+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "7cda13fed517",
@@ -499,6 +595,18 @@
    "collected": "2026-11-25T21:28:04+09:00"
   },
   {
+   "id": "c12e27ae88da",
+   "title": "[기업] 에쓰오일, 9조 원 '샤힌 프로젝트' 완공",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04dmFERDNmQ1pjekNhOGlqRVhnNWZUY0RPdHh5ajBpdGhVcFpiVnZkV09vemtSQzl3YTNJbDczdnFNODhEMDNZNV9JRkhyRjBKQnJsanhsenJvNmp4R3c?oc=5",
+   "source": "YTN",
+   "published": "2026-11-25T18:05:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "cff61c365dab",
    "title": "에쓰오일 ‘샤힌 프로젝트’ 완공… 미래 에너지 시장 이끈다",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91VURZTWctMl9MY3A5dF9rQ3U2T3hnOGNjZlJnN1hSLW5XRkhZZElUZVNHY09iOUF2UWJ6Umo4SkYtR2ZlUEI5M1g0ckpwTi1OQTAyM0FNZ1hJQzdiOGdHZ2xqNDBGcEFFNHNucEZqeGFWMm14UmRUYWZTYw?oc=5",
@@ -506,7 +614,8 @@
    "published": "2026-11-25T17:56:15+09:00",
    "summary": "",
    "keywords": [
-    "온산국가산단"
+    "온산국가산단",
+    "온산국가산업단지"
    ],
    "collected": "2026-11-29T02:27:26+09:00"
   },
@@ -535,6 +644,30 @@
    "collected": "2026-11-25T21:28:04+09:00"
   },
   {
+   "id": "5e2ad4f334ca",
+   "title": "에쓰오일, 울산 샤힌 프로젝트 준공…생산능력 320만t 확대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Rbjd6OXlSRXhDUko2eXQ3UVhJU2FlLVZRcEUtbDctdWdVbUpJZ1dubHNBNFhseGp2c0lVMldwNFFnRnNjWHN2QkhLS2tFMFZSQUE3dWhmVUdudFZvTGhoenZJeXZpa0gyVXdlXw?oc=5",
+   "source": "뉴스락",
+   "published": "2026-11-25T17:28:30+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
+   "id": "0252f27c818a",
+   "title": "\"K석화 역사상 최대\"… 9조 투자한 '샤힌 프로젝트' 완성",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcXlOVHpkanhaT2lTRVVFQlhKWVJCXzdsenVDQkFITm5vMXlCZUNKRElRZDV4aUtlTVU3MElnSGljb2lGdFNzTVhEZGlpOU9ESFZteEFR?oc=5",
+   "source": "매일경제",
+   "published": "2026-11-25T17:28:11+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "96eed3d1b537",
    "title": "현대엔지니어링, 용인·호남 발전사업 2조2840억 원 수주…국가 핵심산업 에너지 기반 구축",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzM3RVVlRTd09tSTdTUXBKdzJ2UEplTkdnYlRicDA5RGwzVWpFa3VONVN2QTIzM1c4eE5PLW8zNjhqWVE0Sy1ZXzAtcDZIa0RQWkdteExTOW1zOTJFZUw2WGRXc1pkd3VlNWVPUVI1OA?oc=5",
@@ -557,6 +690,18 @@
     "울산 사업장폐기물"
    ],
    "collected": "2026-12-01T07:17:19+09:00"
+  },
+  {
+   "id": "502359d1d0c2",
+   "title": "에쓰오일, 9조 샤힌 프로젝트 완공…내년 상업가동",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GYjVtTlEycGkwcklta2tfNWxvUTBrcWZ3Uy1KeFYxVXRGdXVhRzV2UHozNDFZblpHVXZTWS1aV0hCSG01UTY4UUhYX05xVjE2R2wtS0pSUFhjSldqekN1eGl6b2R6djJVZXpF0gFvQVVfeXFMT29DMFQzdGZBX2hpeDJOMzZMcjVxQl9jdlJiQzU4T3NBUzRMdktqV3JzLTFubWdDV3ZHek9MQWNmcTdqLTVvb1ZuWFQ3WkNjdFdPYkdBbnV3T1ByZDBsWWJPVEw4bVFKdlZHZnMwQVZR?oc=5",
+   "source": "한스경제",
+   "published": "2026-11-25T17:22:39+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "e2c46d955531",
@@ -583,6 +728,18 @@
    "collected": "2026-11-25T21:28:04+09:00"
   },
   {
+   "id": "ad0461a86260",
+   "title": "에쓰오일, 9조 원 '샤힌 프로젝트' 완공",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJcmZVd3ZKUTRiandSbjJ1c0F6U0VfaUlXMWh6UThERmpFWUJfdHZkWWtmcm1IbEw2UlJPQnRCZWwwcDVhM3RmMVZrcGtPRU9tS2RSX3RXUVBLaFpkU3AtMTluNWJfR21uRmdHY1VhT21uS3doeHhYb9IBeEFVX3lxTFBSa1BrT0ZOMmdKSW9SNm82dGJhSHB3MndSaDB2aG5uNDJNdW1rLTU1VmswblhrS2NXbVFLV1NuN09KZjhJaWk4OXFZajVpNS16cHRuQXVRWHRzaFc3eTJsUzFyNm52RlE4LXREa1Ywa1dOeURVdXI1UQ?oc=5",
+   "source": "MBC 뉴스",
+   "published": "2026-11-25T17:05:23+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "8ca5e69bf912",
    "title": "에쓰오일 9조원 샤힌프로젝트 준공…석화업계 구조조정 엇박자 우려 어쩌나",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZcVBuM1lUVlhYMUlqdjJ2TXQ4Y1RsT3JCOXo4RmM3SzVFV1hqQ013eFE0amRQc0luM0hZR2V4d0VHbk1HU1F0X05hZU82LWNrZl9BNUVNU21tbFNKanNn0gFfQVVfeXFMT1lxUG4zWVRWWFgxSWp2MnZNdDhjVGxPckI5ejhGYzdLNUVXWGpDTXd4UTRqZFBzSW4zSFlHZXh3RUduTUdTUXRfTmFlTzYtY2tmX0E1RU1TbW1sU0pqc2c?oc=5",
@@ -593,6 +750,18 @@
     "온산국가산업단지"
    ],
    "collected": "2026-11-25T21:28:04+09:00"
+  },
+  {
+   "id": "203782c05620",
+   "title": "에쓰오일, 9조원 투입한 ‘샤힌 프로젝트’ 완공…정유 넘어 화학으로",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ba001aGNYVkltZDZnRVQ1M2xsc0lhWkY5aUxOLW9VNHBtV3U0c2F2aVV6bjU2VHYwNlRYQ3dZRlpEdG5DaFRmemlzWS0yOWNXV0VVM2QwQTNpWlI3RkViTlp1NmRZbHN4bWloTlFKTF9QVG8xY3fSAWZBVV95cUxPZnVZUVZxcnRBMlU0eUM0S1JLYWpHVmdYOV9MSl9lVnFmT2FRbjNxTmRSdHJfVV9rbVNfNWxHWnJDcmRSSjE0SGRPSmNndVdqQjhOamlVRUdZMmVOZWJXSnRRbk5WaWc?oc=5",
+   "source": "동아일보",
+   "published": "2026-11-25T16:22:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "1cf71c71a855",
@@ -607,6 +776,18 @@
    "collected": "2026-11-25T21:28:04+09:00"
   },
   {
+   "id": "9c46c6664a4b",
+   "title": "에쓰오일, 9.3조 샤힌 프로젝트 준공…내년 석유화학 생산 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qWHhqWElpbXhVanZSSUNvY3ZQbjl0MkV2VHBxYUxoaDBSZHVKallJVFVqdVB1WVl0VW9JRUNsbUJuM1JoWTl2RjJ5WjM5allheURJUm02ZEo?oc=5",
+   "source": "우리경제신문",
+   "published": "2026-11-25T16:14:20+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "d863e3e1e3cb",
    "title": "여수산단, 감산만으론 경쟁력 회복 어렵다",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44Znl1aHBLdkxDSjJ0T0JMcU5uNmpINXQybEU3UkZNWXBSZmJLYXMyaDZGemFYLXk3RWZRbkY1YUFxTEpubkRFS0JTWnk4Mkp3aVhQLVZkRGFUS2VjSmFGMnpnYkFLUQ?oc=5",
@@ -617,6 +798,30 @@
     "여수국가산업단지"
    ],
    "collected": "2026-11-25T21:28:04+09:00"
+  },
+  {
+   "id": "fb5b2b63a84d",
+   "title": "에쓰오일, 석유화학 사업 확장..9조원 샤힌 프로젝트 결실",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QMEc0VXZicEFpZUJGWFd5V05CV0pBV0w5aDlURG1jM09UNVVuVzE4S1JzM3pxS3QyUUlxT1RuMldXY1B2RFZPeEVJbHlIcEtXNVE?oc=5",
+   "source": "한국정경신문",
+   "published": "2026-11-25T16:09:19+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
+   "id": "d1cc0f5a035e",
+   "title": "에쓰오일, 9조 원 샤힌 프로젝트 완공‥정유 넘어 석유화학으로",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IeXdNdm9aVVdtcUZrYVhsTFA1QU4wc3ZIVkxNV21HcHlnMGhsVmJzYWZ5akRZNmVNX0UtREhnT05sOU5aRGJuNUxsOENNamQxX2FpYUpKc3FtV2o1VFNwYVI4Z05iSHhMbThfeFctMnVIOG1p0gF0QVVfeXFMTmtMWEhMX09Ta1Jkb2RILUpPWlp1WGlvMEstUDZqc0NPS3czWkRjcWdhc3NzSkNIVkVkV2FxcnZjSjE1U0FpQW81aC1zbllmYTNyUnZnLWc4bDdLY3FKMWwxNkU4NWJrSGN2S09fX3RuN0FDeW4?oc=5",
+   "source": "MBC 뉴스",
+   "published": "2026-11-25T16:05:42+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "bc9d176c6cc3",
@@ -653,6 +858,18 @@
     "온산국가산업단지"
    ],
    "collected": "2026-11-25T21:28:04+09:00"
+  },
+  {
+   "id": "29dd3747718b",
+   "title": "에쓰오일 샤힌 준공…울산 다운스트림에 기초유분 배관 공급",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VbnJtUmpYeFRIZ3BMN0NzdzJmUlJKM3pXRm5QTEVlQzBGYXplVVhfRGY5YldQbU5tMzlTdTk3YkJTbUR5Yk1ZeDNuOGJlTTlqVE1KdWZNUWQ0WXc3a2VtVFhRbkNVMDJzVEV0Ul9n?oc=5",
+   "source": "중소기업신문",
+   "published": "2026-11-25T15:48:43+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "11fe267e1ac3",
@@ -716,6 +933,18 @@
    "collected": "2026-11-28T03:48:01+09:00"
   },
   {
+   "id": "8d64c78634fc",
+   "title": "에쓰-오일, 9조 2,580억 원 규모 샤힌 프로젝트 준공… 석유화학 생산 기반 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnN1o5WjZzQWM1N2tIOUZxZ0pkYVEyLTZNMTZpbWFFZUNaY1l4U3Fza1hkcC1pZGZ4QWtuMDJobGZHa2dNOU4wWmJ1RHRBTjVqVWRseXc4bHpJV0JNeXh0ZHhZU0IxeWM?oc=5",
+   "source": "기계신문",
+   "published": "2026-11-25T14:54:22+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "17a8e4bbf940",
    "title": "폐수 재이용률 90%…삼성SDI 울산사업장, ‘2026 녹색경영 우수기업’ 대상",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZVF1WFlBY0p3M09QMUhxeVV1bmFYY2lUcE5UdEhHZlQ2Q2lGSENyWXFWSlF3ZmlMcS13MzltVEFpTk4wS2EzS3Z4YlBQd1Q1ME9ZR0FDeFo5S1VBX1hoQXJ4WHhRdG9nbjNNUNIBbEFVX3lxTFBqZVF1WFlBY0p3M09QMUhxeVV1bmFYY2lUcE5UdEhHZlQ2Q2lGSENyWXFWSlF3ZmlMcS13MzltVEFpTk4wS2EzS3Z4YlBQd1Q1ME9ZR0FDeFo5S1VBX1hoQXJ4WHhRdG9nbjNNUA?oc=5",
@@ -738,6 +967,18 @@
     "울산 사업장폐기물"
    ],
    "collected": "2026-11-25T21:28:04+09:00"
+  },
+  {
+   "id": "f94336901728",
+   "title": "에쓰오일, 9조원 샤힌 프로젝트 완공…정유서 석유화학으로 확장",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0X1ZtdjdzWHRzLVlYcmZnVmhwYXE0dHlyRlI0bzJmTTBNSWFoRTNDeXlWTGZGMVdUaXpVd19WaHVxeDgtTzgyYjVSYmdzZmFRZkg1MUpwZjNNMFNlZG80dTRlc2JSZ1FZcE9CR0c0Z0k4Rjg?oc=5",
+   "source": "스페셜타임스",
+   "published": "2026-11-25T14:31:33+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "fe9532431d0b",
@@ -764,6 +1005,18 @@
    "collected": "2026-11-25T21:28:04+09:00"
   },
   {
+   "id": "ca599657a478",
+   "title": "김상욱 울산시장, 아람코에 ‘남신항 에너지허브’ 러브콜",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YUUNSZnY5Z01fdXZnTlFoZ2xYNHdVUGx3TTZRbE1tRTdMV0lyOFd1aDc1azlDSXNwdnVYWXpGZzNZQ19UMnY5NWxhbmhud2dlS08tbXpwNGhPOERoOVpBU0FKTDlMV25IZVE?oc=5",
+   "source": "서울Pn",
+   "published": "2026-11-25T14:21:32+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "a4ab538aa482",
    "title": "샤힌 프로젝트 준공으로 끝 아니다… 정부 “에쓰오일도 석유화학 재편 주체”",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS0JrNFJwd2kyYVAxSlpJclZEaFpoSFJ4R0lQY2FsVXd0MjBVN01WVDBhYV9Ray0ydUw4cDRzOXRDNFhFdVBkeWxGRE9ad2lLWUxGQjZGdUZMZXlnNEkxVmw4WUNBLVJJVUFwd3didFFGcnk5SlAxOHJ2UFVNM1ZMb1VVNGrSAZgBQVVfeXFMUFM1X3pTNTZZdmRLcXl4MmVfbFowd040RGlZaXNTX2JWakJSZ01WYURQeDBfdmotUmVCbVBjdnBqZ0t0WW9fcGNkTi1GVHFuOUlJZEQ2dVZvcHVtdnotOWF4TjJhR1V4dEg5NGNBVkQ1QzRIeFRLT0hwV2tNeFVibGN5SWRUQTVOWDdvTm1vcVF3blNDTGZ3NnA?oc=5",
@@ -786,6 +1039,18 @@
     "울산 사업장폐기물"
    ],
    "collected": "2026-11-26T04:05:02+09:00"
+  },
+  {
+   "id": "87bde90e7fa6",
+   "title": "에쓰오일, '9조 투입' 샤힌프로젝트 완공…年 230만톤 생산능력 갖춘다",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pUzhfeFg4WjRrYTRITEczN05RSU1TSEZCaGdhRkdnWnJaX3F5eXpHSmhJTUQtajVvb1o3V3owZjFLRUdFQVpxMDVuSE5Wdw?oc=5",
+   "source": "전자신문",
+   "published": "2026-11-25T13:51:42+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "2d82a016cbd2",
@@ -872,6 +1137,18 @@
    "collected": "2026-11-25T13:50:36+09:00"
   },
   {
+   "id": "963f65c9b640",
+   "title": "울산시, 아람코에 남신항 투자 제안… '9.3兆' 샤힌 이후 협력 이어간다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzTnpNTENuQmMzd1JhWVdVQWF0V25JTDc1c2RTeDVfaVJZRHZaU3pxRHNuRDc0c2xLLUgyc3JkU21MMXR0UkJuT3NQOUlxbGJEYWNyanlfSlNxV2w3X3laNXRtU05VOVpEemF1eDFHT3NiT3hv?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "2026-11-25T11:51:42+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "d2a92db07d32",
    "title": "샤힌 프로젝트 준공… 울산시, 아람코 후속 투자 유치 나선다",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PSWZVWXh5Z0FNRFRWRDF3WG54VENlbzM4bG5WY1BmeG9rSXFzSkh1U3JyS2hVZW91TzJHNEVaYzNKNG5LS3VvaWQyRGhJRWNtU2pzcUQtcVpURjJVWjJIZg?oc=5",
@@ -879,7 +1156,8 @@
    "published": "2026-11-25T11:46:35+09:00",
    "summary": "",
    "keywords": [
-    "온산국가산단"
+    "온산국가산단",
+    "온산국가산업단지"
    ],
    "collected": "2026-11-25T13:50:36+09:00"
   },
@@ -968,6 +1246,18 @@
    "collected": "2026-11-25T13:50:36+09:00"
   },
   {
+   "id": "23ff85a95394",
+   "title": "삼성SDI 울산사업장, 폐수 재활용·탄소 감축 성과로 ‘녹색경영 우수기업' 대상",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3OFZMLXAwVDBnZ2dpWGp6UmVUSThCeGpYYjBuLWxSbFUyQzgtbTdoOUZ4U0RpLTlfV2REamlJR3VhcXNWOFRsRTVNeEMzajBkUHlXSTRXR0psVHNTX0NDOVlvLXBZVHdi?oc=5",
+   "source": "시사캐스트",
+   "published": "2026-11-25T11:08:47+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "efe557d1ee22",
    "title": "9조원대 샤힌 프로젝트 준공…울산, 아람코 추가 투자 유치 나서",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PbXYzVVhBM0ZEcVlUTmFiYnFsMnBYRm9jRVRrTTZkU1Q1UHcwRzFhYnBRelZlSDVNT0twSk8xZnQ3cFh6YU9mV1NlXzRpLW1DTGtSb2MxT1VidWZvZE1tS0p5QVhuZm8?oc=5",
@@ -975,7 +1265,8 @@
    "published": "2026-11-25T11:05:12+09:00",
    "summary": "",
    "keywords": [
-    "온산국가산단"
+    "온산국가산단",
+    "온산국가산업단지"
    ],
    "collected": "2026-11-25T13:50:36+09:00"
   },
@@ -1184,6 +1475,30 @@
    "collected": "2026-12-01T07:17:19+09:00"
   },
   {
+   "id": "a77e5b545aa2",
+   "title": "삼성SDI, 배터리 생산부터 자원순환까지… 울산사업장 녹색경영 대상",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4LVZ4QUdwTGFCMFAzNTZLZVBjRE5TVEZoUU5aRmhkYTdDcXRGVjJoQk9xN1JRazdOMkF2NWJBdTdRM0c2aUpiRXVoZDNYUHVFQU9maUFfSjRaQnlJd2x3SF9ranFHTkpUUHpsZVVYTXI?oc=5",
+   "source": "비즈트리뷴",
+   "published": "2026-11-25T11:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
+   "id": "3cd3028a838d",
+   "title": "삼성SDI 울산사업장, 녹색경영 우수기업 대상…기후부 장관상",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xamdNX1RWbHVlOHNJcHg0LXllcGJuSjd3cFpMWGxRRVVQZWJ2M3RLUFBUY1RKc1hXMnU0NUE0Mi13dHdYRnR2WFQ4cWFOZU85RnBRVnJxLXFVS3RrdFFaaWZLWWp6NzJGVjBr?oc=5",
+   "source": "서울타임즈뉴스",
+   "published": "2026-11-25T11:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
    "id": "1a310adc81ef",
    "title": "현대엔지니어링, 2.3조 규모 용인·호남 발전소 사업 수주...에너지 인프라 시장 공략 강화",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hWFU2SWhsNnZKSWM0MG5DTkFMZnVkSm8tQVA0b0xYS0F5aDI4Y2dmb1BlS216MnNEMEtLdFVSMTlMWmtKMGYxNlFEQThGR1dhVWZWc2tpaTlCTU1GTEJNOVNPYmlMQlcxSUI1eQ?oc=5",
@@ -1206,6 +1521,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-11-25T21:28:04+09:00"
+  },
+  {
+   "id": "ff1b687e1eac",
+   "title": "에쓰오일, 9조원대 ’샤힌 프로젝트’ 완공…석화산업 최대 규모",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jNGlyRVhfTnFWYzZvM3BGam5oRjFVSDNUZ3dReS0yYXdkRnZSVWxVMG5QVTFScjZ1aFctQkNZZkNlMlRhZ3BITDcyTzJmRzJXQjIzaHlxdFA4N1pBQXZGUW9qM1RfNUU?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-11-25T10:29:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "babd51bc1af1",
@@ -1254,6 +1581,18 @@
     "온산국가산업단지"
    ],
    "collected": "2026-11-25T13:50:36+09:00"
+  },
+  {
+   "id": "93ece026ae37",
+   "title": "에쓰오일, 9조3천억원 '샤힌 프로젝트' 완공…울산 석유화학 생산거점 확대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zVDBLNU9EeVFyTGJ3ZlpZdnJMRE1rWVJRRVBkS2FMSlBXVHZtTmQ1Y0ZJZjJWSkp3Umc2c1VzQk9QVlBVdkFpckdHM3hZZFROa1F0ekVyUFBkMHpJcnRtNldEX0I3amRrWXlv?oc=5",
+   "source": "해사신문",
+   "published": "2026-11-25T10:09:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "12520c1150da",
@@ -1326,6 +1665,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-11-25T13:50:36+09:00"
+  },
+  {
+   "id": "e20365f100c0",
+   "title": "구조조정 한창인데 9조 설비 준공···샤힌 프로젝트 역설",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTDdDOGNua2UzalFGQTVEektNQVh2bU5Ja3dkaGRaRS1ZQVptc1AyWVF1SGstUnc4OUJFYjlzR245RmZCbUVseWh5NDY0Rlc4S3NHcHNPUmlUZw?oc=5",
+   "source": "브릿지경제",
+   "published": "2026-11-25T06:01:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-01T19:38:50+09:00"
   },
   {
    "id": "2fca7af51035",

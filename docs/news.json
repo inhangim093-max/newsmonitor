@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:44:58+09:00",
+ "updated": "2026-12-02T15:45:03+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,78 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "caaa3e215cf8",
+   "title": "여수산단 산업도로, 도전과 성장의 대동맥",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MFQyN3VTZDEwZ2hUVjZYMDVxZC0zRGY1VTFSVHdxRDlqc09WcDQ5OTlXcERZak9oMkgxblFFMjE1RUc4bDYzUXpndVAyRGVZdWYtdjhXWE9EVEdseUN4Z01DXzVqQzA?oc=5",
+   "source": "여수신문",
+   "published": "2026-12-02T15:06:35+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
+  },
+  {
+   "id": "4323ab98627a",
+   "title": "여수산단 협력업체 52% 급감…실태조사·전환계획 부재",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mVVI2YzJXRGhtMElZSk1MQVpWbUVHd3dXbERVeTFKRm9ISnBkc3VWTnFrWHlic05QdGh2eHdVV1lETWxHbG9WMVJOUVR3OFJ0ZzVwQ25TbG05SllqVi0xNDVaRnB4QQ?oc=5",
+   "source": "뉴스탑전남",
+   "published": "2026-12-02T14:16:24+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
+  },
+  {
+   "id": "3d6a39c6b21f",
+   "title": "여수 테크니션스쿨, 산단 구조개편에 맞춰 인재양성 ‘대전환’",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MOEVpc3J1MHc2S0VTZ1dtTUNTckZKVWxDNGswSXUzZzdsb1o1bjZKVG4xSzFXR193UFhkYm1Mb1lRUU51SG1JNl9kY004OFBjaFdDcTFOcFI2NmxudkZSbDdn0gFmQVVfeXFMTktwNlFVdXdYMnhWWTMyV1pmc0xEeF8tMkNUTlc2M0RNeU9jRXVpV1lNYmREWG1CbFlIRzczeWY3WmRZMlFPODRfVUN4aHJEU3VoZzlkcHIxcUZSTTExaGtodHFqdXVB?oc=5",
+   "source": "전남매거진",
+   "published": "2026-12-02T13:56:43+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
+  },
+  {
+   "id": "74a06723b435",
+   "title": "울산시, 겨울철 고농도 미세먼지 저감대책 본격 추진",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OOEp2N0k5WDgzRWIzVkVOWmJUMFhKcDRRNF9zQ2VYNXZNcnFoYXdUakthczFWaWtnWGxjaEJFbEoxa3JncDBxZ0NuZmJpX3FrdkxOdkY0dEN2N1pNWms0eExWUk4tcUFwWGRhbFNR?oc=5",
+   "source": "울산종합일보",
+   "published": "2026-12-02T12:57:16+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
+  },
+  {
+   "id": "168242d54d5b",
+   "title": "“반도체 뜨고 석유화학 위축” 여수 테크니션스쿨도 대변화 예고",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NMnlMaVVfRmpTNTh2MS1sMmp0REZSNnZ5dWdpczR0Nk5JYkVwUjlGdGFOVldQWlBndVF2Qm43azdNZXJ0b0RwVVd1VkpQTEtkVV9pbURFS0trYlFUM29wOFRkb1FNZFcy?oc=5",
+   "source": "남해안신문",
+   "published": "2026-12-02T11:22:01+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
+  },
+  {
+   "id": "40e42dc0a5ee",
+   "title": "울산시, 내년 3월까지 미세먼지 계절관리제…5등급차 운행 제한",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DaWpaZWgtMHNkQUZha0NFSmUxbm8zZXRpdk0zVndRemt4M19UM21xTF9UeDVqNFIwbjVTcERwbEx2VGVtc3dMenlFazF1cFBOYnJLanFwVXpGZ3fSAWBBVV95cUxPWFhORWJQUWkxdVI4QVNkSndJQ25KVjRxbElhYzBfRnBvQko1X19kUE9wRWlqbWZQT2pMZEtfdGNxYzFMTTJXNzh5a093ODhFV0ZsQ2x6akJOUDVicnZaeC0?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-02T09:00:04+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
+  },
   {
    "id": "b1d20ac5b68a",
    "title": "여수산단 공장서 작업자 끼임…경찰 사고 경위 조사",
@@ -62,6 +134,18 @@
     "온산국가산업단지"
    ],
    "collected": "2026-12-01T19:38:50+09:00"
+  },
+  {
+   "id": "7a12aecbe4c2",
+   "title": "지역사회에 전한 13.2톤의 온기…고려아연 온산제련소, 취약계층 김장 나눔·후원 전개",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53al9fNVBsdjRVZXlDcXp5c1VTS2R4b3Y5QXdxYlJTN1RpZHkwT3pMLWc0OWVSOUEwWVBiY3drdkRGWTkyNGNtODQxdkNWZEgtNFFGWXlyTzZQVW1jN1dYX21sSF9Yd3VXUVJoaTlNQVrSAXRBVV95cUxQNm5sN0hWc192R2dLLXlnclpTeWUxSnZPYU9qbDRIV3p5cUlVcXdXczZKR0E5RGZDcnJvTkVFMFlWTWFMVms4SmxTSk1JazBRZzBEWHYzSzdHLUFNUko3b0NGbE1CckhfdjJ1YVk5bGFGUURHcw?oc=5",
+   "source": "더페어",
+   "published": "2026-12-01T10:17:08+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
   },
   {
    "id": "9960274a98d8",
@@ -474,6 +558,18 @@
    "collected": "2026-11-26T04:05:02+09:00"
   },
   {
+   "id": "e903e741e151",
+   "title": "삼성SDI 울산사업장, ‘2026 녹색경영 우수기업’ 대상…ESG 경영성과 인정",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50c2FqUEFtZFdKdWNERUtnbnJqUzZiLTRvRlVtRFFieXpBLXpvTWJEejBnYXp2TXB1X1dhcXhHZHFhWnF0MXpHUU5VdkVNSy1LZWFIbjhqRHdVdlY2VHpoeUdGRlY5Q3p3VkVF0gFvQVVfeXFMTVlQMkZCakZobUVfeC1mU0M1ZUhGa0kzSVN5NVpWSDVyZnZHdWhVLWxGWGExbFRhdnlTcFJqNDY3MEh1WWYzWXFUalV0SXBqOVZ5ZmJkaFcxMGp1UDM2LWV0NlNpVHhvRlIyZ001STV3?oc=5",
+   "source": "더퍼블릭",
+   "published": "2026-11-25T22:33:16+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-02T15:45:03+09:00"
+  },
+  {
    "id": "de47dd8e310c",
    "title": "\"정유는 웃고 석유화학은 울고\"...여수산단 희비 엇갈려",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NRVdUQVloSk5YTW02aE82bUwzS3hiN0VadWNkQzZ1bXR6Q1UybHB0RzNwVVFoUDRKbi1Gc2dIYzJLQjlJczZyMG0xS1pIRGlYZGhGWTJndWQxc0JTREc0NQ?oc=5",
@@ -663,7 +759,8 @@
    "published": "2026-11-25T17:28:11+09:00",
    "summary": "",
    "keywords": [
-    "온산국가산업단지"
+    "온산국가산업단지",
+    "온산국가산단"
    ],
    "collected": "2026-12-01T19:38:50+09:00"
   },

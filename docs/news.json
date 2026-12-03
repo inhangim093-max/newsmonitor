@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:21:44+09:00",
+ "updated": "2026-12-03T10:55:12+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,54 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "7e668a990f59",
+   "title": "울산시, 겨울철 화재·안전사고 대비 8개 분야 52건 합동점검",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lRkhwUC1qTi1zaEhNWGxOSkxNR1VPdlpMSTh1V0FoSWxEcjNUUlIxd0NSNzMyeW51ZmFEMV9pTXFScnN2NGRKZHM0a0hnZkR5U0ZqRDFGV0hwMkXSAWBBVV95cUxQVGI2ZXZldGNVVFRjMVh4d3NTbXRxM2p3b3NXaTJhSzN3S2tkcWpFVUtJTTQ0NFhnNzAtMEZyd3k5eGl1dERPeEpINUZpODhLLWhnS1JERmNRajhiXzFTb2g?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-03T10:05:59+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단"
+   ],
+   "collected": "2026-12-03T10:55:12+09:00"
+  },
+  {
+   "id": "6a78577ee06c",
+   "title": "울산시, 겨울철 화재안전사고 예방 합동점검",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsczhaV1h6d3dqenk2U3gzM1ZVaWxBb21MT01sTTZlemQ5Z2FkWUJ3Y09pUjIwczV6VHNBOXIxLVpLNVFfNUtET0xoVGUwMW5tdmNRck1WcTZXczhC?oc=5",
+   "source": "아시아뉴스통신",
+   "published": "2026-12-03T10:01:50+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단"
+   ],
+   "collected": "2026-12-03T10:55:12+09:00"
+  },
+  {
+   "id": "daba34854bcf",
+   "title": "여수산단 석탄 저장시설서 석탄 더미 붕괴…1명 사망·1명 중상",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uSURCVkZmRHFPOExHMzVib3hrcGMyODJ6YzZZbmpWSC1CWnFOM3ZXSW1VaWVGWjBqSWRCVnd4YV80XzRwUmFUWmxIaU4zeTZ1YjZxMEwwaE9JbnprMkZsYWU4bGFzRmUz?oc=5",
+   "source": "여수넷통뉴스",
+   "published": "2026-12-03T08:24:52+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-03T10:55:12+09:00"
+  },
+  {
+   "id": "12c5f267c1da",
+   "title": "주철현 의원, 여수넷통뉴스 창간 15주년 축하… \"시민과 함께 여수 미래 여는 언론 되길\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XVWZUMDFjaXhjTlhTeWw2UGdLWjUxUjVJQjlBWHlOVHFvcVlGTXZfd190SGtlSXpTYUVxMERqX2NYcm45SEt4ejlSUGl5WnB6dGp1YUxFZnFzRC1ZcmVXaUdSd0ZPaG1HeWc?oc=5",
+   "source": "여수넷통뉴스",
+   "published": "2026-12-03T07:26:32+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-03T10:55:12+09:00"
+  },
   {
    "id": "3f132cc652c9",
    "title": "울산시, 제8차 미세먼지 계절관리제 시행",
@@ -60,7 +108,8 @@
    "published": "2026-12-02T20:54:33+09:00",
    "summary": "",
    "keywords": [
-    "여수국가산단"
+    "여수국가산단",
+    "여수국가산업단지"
    ],
    "collected": "2026-12-03T02:21:44+09:00"
   },

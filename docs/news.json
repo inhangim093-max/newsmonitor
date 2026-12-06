@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:08:01+09:00",
+ "updated": "2026-12-06T20:38:56+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,30 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "e108d542d08b",
+   "title": "롯데·한화·DL, 연내 '여수 1호' 석화 재편 임박",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ib29aZXlMLVlyb3JiODB1WUlXNWI5dHBYQzJrSGQ1ODBMTElTLW9VX20tVFR6QVRiNG8xckNlQzlDUHlac3hDMldSMW1TSy1oWjNxSXhBR0RPcmlxd3RGU2cybE1QMkM3?oc=5",
+   "source": "www.ebn.co.kr",
+   "published": "2026-12-06T19:19:58+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-06T20:38:56+09:00"
+  },
+  {
+   "id": "a5b9b18c5283",
+   "title": "여수기업사랑협, 내년 기업 경쟁력 강화·지역 상생 ‘앞장’",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3QnhCd0t4bHR1VktCMmdwSXVwbmdPY1h0b0gxcmp5VzFRSks1X0NER0NKV09RT2VCak1NWTNRQUMxdzNiaXM0Wl91VDd3ZGEzSUZuamtzRTFkaW5aZW5EQ1EwVmJIRm9zLWFib0NlTGHSAXBBVV95cUxQd0J4QndLeGx0dVZLQjJncEl1cG5nT2NYdG9IMXJqeVcxUUpLNV9DREdDSldPUU9lQmpNTVkzUUFDMXczYmlzNFpfdVQ3d2RhM0lGbmprc0UxZGluWmVuRENRMFZiSEZvcy1hYm9DZUxh?oc=5",
+   "source": "남도일보",
+   "published": "2026-12-06T14:11:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-06T20:38:56+09:00"
+  },
   {
    "id": "8ed382639e16",
    "title": "여수 국비 8,542억 원…산단 재난 대응에 30억 증액, 경도 진입도로에 148억",
@@ -194,6 +218,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-04T06:26:57+09:00"
+  },
+  {
+   "id": "9bf335f53cc9",
+   "title": "낙동강 유역 가뭄 비상...양승조 수공 사장, 용수 확보 현장 점검",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMVXBTMDhGanBxQzBqWEVsdGlpV1o5Q3Zwa0FhaWVkemswU0FXeGNFRVlSSUhfM2NkSHNLelVtQlctbFBjSmx5dTdIbktZVDBjeVJyeEZLTW5MT1Zr?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-03T17:21:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단"
+   ],
+   "collected": "2026-12-06T20:38:56+09:00"
   },
   {
    "id": "f0a56c0a73ce",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:16:42+09:00",
+ "updated": "2026-12-07T21:59:14+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,42 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "7008e403ecab",
+   "title": "울산 석유화학산업 구조개편 '안갯속'",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Z3dhdVNBcEdCcENJa3RCdThUY01WeHRyTy1pZkNlbmxjZHNFRkFkQVhxQkhxVVlxZnNhLW5nVjFBTUlheVNVUFFYNkZEOGJHWktyZHJPRjlpN3o0V2JDSW9MaURYZjBPM3RPTGZR0gFyQVVfeXFMUDBqUllIc2RZR21qZWtfTmNzRXRQOGFReVJIdFN6TzdfaV9tRjJRazBJcXZTTzVnM3dCQTlPUDRvbU9telBiUzBWT2JUWGx0enB2bjI4a1RCQWZpLXY3cjlPemY4YWpHTlNUNGFWU2J2S0Fn?oc=5",
+   "source": "울산신문",
+   "published": "2026-12-07T20:10:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-07T21:59:14+09:00"
+  },
+  {
+   "id": "dd7230179e60",
+   "title": "1450만배럴 원유 비축기지 ‘여수 패싱’ 안된다",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51eDJEYV9ZMVN5cUZlTXFiMFVFZHNfZUNtTVNmd1VuZlZXempGWExha3dSTmVXSU1wRHczeW53WWU1cC0tOEZj?oc=5",
+   "source": "무등일보",
+   "published": "2026-12-07T16:23:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-07T21:59:14+09:00"
+  },
+  {
+   "id": "49765b13ff85",
+   "title": "조계원 의원, “여수산단 재도약을 위한 예산을 확보..여수 국가예산 8,542억 원 역대 최대!",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4T0JMLTRpQlJqWTYtQ3dYT0FJRV90Z2RVQVA0aVNBRUJCQUpyNkgxREJmVkNhLWxWM2R5ZE5JWFI4ZjJm?oc=5",
+   "source": "일등방송",
+   "published": "2026-12-07T14:47:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-07T21:59:14+09:00"
+  },
   {
    "id": "136177819b77",
    "title": "여수산단 1호 재편안 최종 타결…정부 압박에 울산 산단도 '속도전'",
@@ -435,6 +471,18 @@
     "온산국가산단"
    ],
    "collected": "2026-12-03T10:55:12+09:00"
+  },
+  {
+   "id": "97056d7e0ffa",
+   "title": "고려아연 지역사회공헌 4년 연속 최고등급, 상생의 가치 빛나다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iUURvdFZDM2p2QmNTRUIzdDFKMm15M2VVcXA1bGRKOEZQTXI0Y05WeXBhNEt2bl9naFdEbG9uVkx4Znp5WXExdEt5UzJ3TjdTODlWemV2SDN5eC1mclNCRjYwbE9VOTZDRUxpMmZzQjhkT0U?oc=5",
+   "source": "울산종합일보",
+   "published": "2026-12-03T09:00:19+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-07T21:59:14+09:00"
   },
   {
    "id": "daba34854bcf",

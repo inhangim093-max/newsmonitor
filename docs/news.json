@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:45:04+09:00",
+ "updated": "2026-12-07T12:16:42+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,18 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "136177819b77",
+   "title": "여수산단 1호 재편안 최종 타결…정부 압박에 울산 산단도 '속도전'",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RWGVqc0IxbFhKU2Vld3dnR1NzbG1JWjNSU1V6TWtJR2RleWtIVWg3bk9XcjI4ZVNUQ1RpSldWOTFBT2VUUTNnTHptblVDZm5XSER4YkxZS05RSnVqaEVOdVdTV3l5Rk81OEtIY25LWVQ5MVVJ?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-07T10:19:47+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-07T12:16:42+09:00"
+  },
   {
    "id": "1de613c2e2d5",
    "title": "조계원 의원, 여수 국가예산 8,542억 원 역대 최대 !!...“여수산단 재도약을 위한 예산 확보”",
@@ -158,6 +170,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-04T19:59:07+09:00"
+  },
+  {
+   "id": "4fb3f798fd8c",
+   "title": "샤힌發 공급 느는데…구조조정 찬물?",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51aGxwb1JfRVlPZjRXZzlmWE04NWFnelg4c3BYSEhKRkkxMUdvVk4zRFlsUy10X3lVYy02WFRPXzVXWlA0TGZqNUxKd29nQnFLUkxSNlJR?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-04T14:39:31+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-07T12:16:42+09:00"
   },
   {
    "id": "d52d2c5adbe0",
@@ -616,7 +640,8 @@
    "published": "2026-12-02T14:16:24+09:00",
    "summary": "",
    "keywords": [
-    "여수국가산단"
+    "여수국가산단",
+    "여수국가산업단지"
    ],
    "collected": "2026-12-02T15:45:03+09:00"
   },

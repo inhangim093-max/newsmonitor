@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:31:56+09:00",
+ "updated": "2026-12-08T23:08:20+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -28,6 +28,90 @@
  ],
  "articles": [
   {
+   "id": "58dd495f3708",
+   "title": "여수 석유화학산업 재편 급물살… 4개사 통합법인 설립 합의",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hdmhXWjdsT09DUWYxYzBwSk01R2F5LW04eDE0bkQxYlliRElfRDNwMnBSUDIweTlmVmc2aGk0a01wZHZVZllMT0tNamkwTmgzd1haSjVja3h4dVAwWVl0REJJMTEwMWU2bnc?oc=5",
+   "source": "여수넷통뉴스",
+   "published": "2026-12-08T20:16:31+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
+   "id": "0b7d83272cf2",
+   "title": "여수산단 석유화학 4개사 사업재편 합의…‘여수 1호 프로젝트’ 급물살 기대",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRzZoM3EybkpiZHhiLXZ6N2FnWWlEcUtLajZaWHV2SEdna1M3dFlZNnI1YURDZmp6dGx5LTBkTGNkem92ckR4aDFZVnE4aFdtX3ZKeVExU3gxVVJBVTE2SU9qbkFmeU5sUXlCbXZYR3LSAXBBVV95cUxPV0c2aDNxMm5KYmR4Yi12ejdhZ1lpRHFLS2o2Wlh1dkhHZ2tTN3RZWTZyNWFEQ2ZqenRseS0wZExjZHpvdnJEeGgxWVZxOGhXbV92SnlRMVN4MVVSQVUxNklPam5BZnlObFF5Qm12WEdy?oc=5",
+   "source": "남도일보",
+   "published": "2026-12-08T17:51:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
+   "id": "3cd0f323b642",
+   "title": "여수국가산단 석유화학 4개사 ‘사업재편’ 합의…NCC 연간 139만t 감축 추진",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FRzFqTnE5MG9OU1lvekN3THpZSjFxLVNuMlhsNlN3RHdydlhpeWhrUHdwNjBjZElnMG9URnhSaDBMWjN6ckhpVk14SVpWNWRNU0E1aHVMSEdkWUZ1c0RDVHZWZ3o?oc=5",
+   "source": "지이코노미",
+   "published": "2026-12-08T17:38:35+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
+   "id": "a0008488b2f8",
+   "title": "여수국가산단, ‘여수 1호 프로젝트’ 사업재편 합의",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iUzNPWjhTdkFoa250N3RMREJuS2dCcEtDWExuOFZ1YXUtNUZLVXAtZXFnRlpDY19hNzBmdkQ3aFRsYTZ4NkQxNG13SWtnc3hMVWJZVktCT3ZZSHBMcHplQlFhLVEtQVBB?oc=5",
+   "source": "남해안신문",
+   "published": "2026-12-08T17:31:43+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
+   "id": "d8f85aadfe4c",
+   "title": "여천NCC·롯데 통합 쟁점 합의…18일 MOU 체결",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBta3hKMVdlZUNtd29iRE0zbXZLQVVaZUdYRjdqS2xXYkNEbjNPSHJPUjhrRlFCcHZQbF9VWVlwV3pxUmUyd1ZmTGQ5VTdBZnB0WlZlZUhPNDVseG15UWVCSWVFcjg5MEk?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-08T17:26:09+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
+   "id": "2b5528ff0585",
+   "title": "여수 1호 프로젝트, 석유화학 4개사 통합 합의",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWNnFmTmtFckdlbXo0ejZJYkd2Mll6RnFBaFBhOFBHVm82Y1FQVHR3aUNaSWVTcEl1Z2ZDS3ZLalhOclhyTTVvYVhQN1NjbHRlUWxqSUd1Zw?oc=5",
+   "source": "전남인터넷신문",
+   "published": "2026-12-08T17:07:58+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
+   "id": "32d0b695739e",
+   "title": "여수산단 '1호 사업재편' 주요 쟁점 합의…석유화학 재도약 기대",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ocUZyaWN3RVJ6MHAxMXpFTTlTTG1KcmxLSmttTGZRS2dXNHVzV05WRG1lQ05CNEpIY1NqbEVQU2pHSk81bTYtZFYtd0VidWVxSGdZRWRXd3FmdExvT20zNQ?oc=5",
+   "source": "KBC광주방송",
+   "published": "2026-12-08T16:40:01+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
    "id": "5a710f679c4c",
    "title": "‘여수 1호 프로젝트’ 사업재편 전격 합의…여수산단 구조조정 신호탄",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZQm1ncUhQaHdIM1BVVDdfN3lCdEdwQkJLMG1PZEE4LWdWbDIybTNwSWhta3daLXN4NjV3UGstc2dmZjR0WTBkbGQ2T2NpdzJXV19VbzlQQjE3XzJrOFpxQ0ZxcmRUbzQ?oc=5",
@@ -52,6 +136,18 @@
    "collected": "2026-12-08T16:31:56+09:00"
   },
   {
+   "id": "66739df53e51",
+   "title": "석유화학산업 구조개편 본격화···'여수 1호 프로젝트' 통합법인 설립 합의",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jdkMtQnJvY216U1VkMlJMMXAxdUR0aHJUOGxTQy0yNVpacEhfUVdkZzRqT2JHc0VvM1VXc3dsWGJ4U1BVeXJrVm80bGxUWXNkUFFROTJVWW1uc3FlRjg3VHRnMDVlUUZsaWc?oc=5",
+   "source": "서울파이낸스",
+   "published": "2026-12-08T16:09:06+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
    "id": "7f3f3cf63390",
    "title": "여수 석유화학산업 구조조정 본격화…‘여수 1호 프로젝트’ 통합법인 설립 합의",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PX1BaZVNJeFN0Ukd1dndESnltdGNTN0plVTRTMi1ZMlhRTlR5bUNDWko1LXNZaUdHNXFYWlZreTlrb2tpNGNnd3Z3enRnVy1nUVVISXJDcXQtdXRHSmxITQ?oc=5",
@@ -63,6 +159,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-12-08T16:31:56+09:00"
+  },
+  {
+   "id": "aaf011c10697",
+   "title": "여수산단, 20년째 김장 나눔…누적 10억원 상당 이웃사랑",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wdGhaWk9SSG5YNGZ0dUVNa3Ryek9KYk53MXZtcmxOcGlNMTVFbjEyMDM5WDc0RGVxNVVUSXdsRlBBeGg4aHo2YTFEMWo1XzI4SkZKeEwtRGpBdkhEVVduVGpfWlVWNExpU1ZFcQ?oc=5",
+   "source": "광주in",
+   "published": "2026-12-08T15:55:03+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
   },
   {
    "id": "4f5a77c54232",
@@ -77,6 +185,18 @@
    "collected": "2026-12-08T16:31:56+09:00"
   },
   {
+   "id": "ba131139dafe",
+   "title": "여수시, ‘여수 1호 프로젝트’ 사업재편 합의 환영… 석유화학산업 재도약 기대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RWkVNY3lJZlVObFlldlJrX3N1Y1F2MTFiMXpIM0swMklSUHFFWEtORk1zMndqd1RKZXhkTGYyWWdzSTEtNHJKUmkzODV4NEJWbndLTnJTNEtpUVZPSVE2NF9xS2YtUDRFVnNtcNIBbEFVX3lxTE1RWkVNY3lJZlVObFlldlJrX3N1Y1F2MTFiMXpIM0swMklSUHFFWEtORk1zMndqd1RKZXhkTGYyWWdzSTEtNHJKUmkzODV4NEJWbndLTnJTNEtpUVZPSVE2NF9xS2YtUDRFVnNtcA?oc=5",
+   "source": "여수시청",
+   "published": "2026-12-08T15:42:49+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
    "id": "1e8e829bc13d",
    "title": "여수국가산단 석유화학 4개 기업, 사업재편 쟁점 합의",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kZ2VZWmpIRW9GeS1ldkwwdFVuVVh6cUtKSFg2VHNCRFFMTEpDLUdjTXRLRkU3TGZEU3FLcFo3ekwybVFfT3FQbGVVZWdFT2Q4NDFFeDJhcUJKLVFpTGhV?oc=5",
@@ -88,6 +208,30 @@
     "여수국가산업단지"
    ],
    "collected": "2026-12-08T16:31:56+09:00"
+  },
+  {
+   "id": "21c20d8c5bf2",
+   "title": "여수국가산단 ‘행복나눔 김장대축제’ 성료",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OWFVGcWluSXZ4UUxPeHcxNE1ubHV0Z0tEc09Gc3V6RVkxU0V6WkM4RVNqNTY0MzNLOVhraHQ5dzhjeVZqQUZod0FTUVlBNmQ2UWJnTFd6ZXZmM3VmSkxMSUtrdFBWQy1ZNlE?oc=5",
+   "source": "www.gmitoday.com",
+   "published": "2026-12-08T15:02:42+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
+  },
+  {
+   "id": "4cb793206ef9",
+   "title": "여수 석유화학 체질 개선…‘여수 1호 프로젝트’ 전사적 행보 가속",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iT1E2VGF1MFU0NEVxZnRMY2d2QVRheFJ2YlRXN0hSSl9SMUY0MVRSX0hzTkNtQzU1bW1UYVVvWkRpaHVvMUoyUDFHUE9NV0FTMWfSAVNBVV95cUxPVzczWW5VZjRVMmNwUVJVY0Noakh0blhPcWY5TkxGX0RvV2tlTnREQmprRUo4b1lEUUhMY1N6eXY0ZE50TGFlYndQVUpMUHpKbWVlMA?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-08T14:28:52+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-08T23:08:20+09:00"
   },
   {
    "id": "6d844a09e9ad",

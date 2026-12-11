@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:55:27+09:00",
+ "updated": "2026-12-11T11:28:58+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,30 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "d235ea2a2a98",
+   "title": "SK·GS 등 정유 4사, 공급 제약에 호실적 2~3년 더 간다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEZ3RQQ0hVS1dacGJWNjFpZGNPOHhObzFPdzZTa0J5RGlMc3JyRTdpUU54RGloSUN3N2dPZXIzRk1YeXBic3FINHdvZzBueHhZX3BaNjgzckRMVWRpd1lpOU9TV1plNV9mS0k4?oc=5",
+   "source": "한국신용신문",
+   "published": "2026-12-11T11:06:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-11T11:28:58+09:00"
+  },
+  {
+   "id": "fb4a24358c02",
+   "title": "롯데·한화·DL 통합법인 설립 본격화...석화 여수산단 첫 사업재편 돌입",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGVXlpR0JOY2p3WnVIZ2NrZ2lYSVBTU0tQa3IzVHR3LXBOUV9ualFxREs0ZWRrdW9BRG9qYU9xS0Jyd1pKR0hma05nNXB1My1MRW1xaFRTUjBaTk8xRmxpWDZHa2pwX05zdHdhOUk0a1E?oc=5",
+   "source": "코리아리포트",
+   "published": "2026-12-11T08:59:58+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-11T11:28:58+09:00"
+  },
   {
    "id": "53f8f3c7daa2",
    "title": "여수산단 4개사 석유화학 구조재편 총괄계약 의결…1월 현금·3월 현물출자",
@@ -377,6 +401,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-10T01:16:27+09:00"
+  },
+  {
+   "id": "170bdc791a0a",
+   "title": "S-OIL, 창립 50주년 캠페인으로 ‘대한민국 디지털 광고 대상’ 2관왕",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5maWFJTlpMUEdaT0ozdUZlYnA5SGpuMURaY3p3cXlZdm5kcU5oX3p1Vk5LVmhoZWhoM3BWeXA4U1h1bVYyRWdBSFZhOVJoRF8ybldTWDdRY3VzUFF3ZnZFdjBmcko?oc=5",
+   "source": "서울경제TV",
+   "published": "2026-12-09T15:33:08+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-11T11:28:58+09:00"
   },
   {
    "id": "dd28e6d2038c",

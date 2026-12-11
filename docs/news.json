@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:28:58+09:00",
+ "updated": "2026-12-11T20:29:41+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -28,6 +28,42 @@
  ],
  "articles": [
   {
+   "id": "6b30ea819e29",
+   "title": "롯데·한화·DL, 여천NCC로 뭉친다…석화 구조조정 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uMEVyN2puX2lPczkxb0h0ajZod1V3VEZ4SFhEZ3h6SFJwbTV4eW9idi0tWl9fdnY0VUlrdGhObmhSTDBuZFlOVFBNbGx1QzlUYlM5NQ?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-11T14:37:54+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-11T20:29:41+09:00"
+  },
+  {
+   "id": "61d32b5fd86d",
+   "title": "여수시, 여수산단 안전사고 예방 긴급 대책회의 개최",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zNC12RTFXLU50RFdZMklxeXpodEU1OGxyeGEyXzFpZ2RiUG81VHlPZzkzQnM5eER1eWh2dlNvWlZhbTBtLXJ1bFZJQ1ViejBxY0psdVZjLWk3NWRKMTBsZA?oc=5",
+   "source": "NSP통신",
+   "published": "2026-12-11T14:24:59+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-11T20:29:41+09:00"
+  },
+  {
+   "id": "4b873337ef1a",
+   "title": "박상신 DL이앤씨 대표, 공식 사과…'심야 소집' 논란 2주 만",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pb1BUM0ZNc2NhX0NXYlpEZjhEdzRpcmZOYjZ6dnd2VXNvOVRaUl81ZVoxb0M1MWFVenkzMWtoWTBJVWI1MWQzR1VHR2NyTTdfMll5dnBNVV91RWRFdDdmZUtfdF9vVlVzNGfSAW9BVV95cUxPTVB3bHJEdFhMdndpRWUwQmlHZHhQWnhDR3pZMjQ3MmZHMHdhaGRmYldzdThEVWNvQU5KV1NQazY2UERFd3JfcEJZRVgwdng0T1B0LXpVWG5qRjVHZ2EwYTJfcmJmaHhPZG5Ja2k1YVE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-11T14:16:55+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-11T20:29:41+09:00"
+  },
+  {
    "id": "d235ea2a2a98",
    "title": "SK·GS 등 정유 4사, 공급 제약에 호실적 2~3년 더 간다",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEZ3RQQ0hVS1dacGJWNjFpZGNPOHhObzFPdzZTa0J5RGlMc3JyRTdpUU54RGloSUN3N2dPZXIzRk1YeXBic3FINHdvZzBueHhZX3BaNjgzckRMVWRpd1lpOU9TV1plNV9mS0k4?oc=5",
@@ -50,6 +86,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-12-11T11:28:58+09:00"
+  },
+  {
+   "id": "b57f2d18d29b",
+   "title": "여수 석유화학 사업 재편안 본격화…롯데·한화·DL·여천NCC 통합법인 설립",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zY09HOTBlTzRIZzNwM3daUklmUFp2QXZqekM2TDl6MG8wdzBXVFlOTXNDU1pMTGZhVExsZUlBaTlfeVJUUzQwSFBYNm1CbnhHNWZuOEs2MEU1bFBYNjF4RTdKTUJNTHVzQjBXMEtn?oc=5",
+   "source": "뉴스인사이드",
+   "published": "2026-12-11T08:21:24+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-11T20:29:41+09:00"
   },
   {
    "id": "53f8f3c7daa2",
@@ -680,6 +728,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-09T15:35:24+09:00"
+  },
+  {
+   "id": "d1e309ae2fd7",
+   "title": "KCC, 세라믹·선박 도료 세계일류상품 선정...업계 기술경쟁 '가속'",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YVkx1UWdyOWVuZlhoREFUdE1ZWDVVeS1Ld1B1YnVtOUZGNGtYRHZIUkZLN0E5dkxZSXRPQ3hTZDFnMmhVbGpUOG51TkVNdW42amg0enFUdFVrb1psQW5BZUstLWV0X3pKVkFTMk1VZjnSAXNBVV95cUxOXzFnNzVOblpBVWt2aVM0Qy1tcUpyWGFvRzBBT0JXU0ZSN1ZEalFtWGVKcDRGMWNJb3FwREEzcXp3WlN1QjhkcWQ4VHF6UnREcjdVZ1E2a2FHWm8waXBFZjdhR2ZuZDRzT0p4RVNsdHl4a1Fv?oc=5",
+   "source": "초이스경제",
+   "published": "2026-12-09T09:36:46+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-11T20:29:41+09:00"
   },
   {
    "id": "a5b5bc0fc3c9",

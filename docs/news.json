@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:18:16+09:00",
+ "updated": "2026-12-14T09:42:36+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,18 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "70a5fbb1cd1d",
+   "title": "[기획] 여수는 지금 어디로 가고 있는가… 민선 9기 실행력 시험대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nV2RpWURTRHVTMUlpY3NkVlJfZTJjdFM3aElMV0dIckhMdTBPQ2kyTEY4bzE4ZHNaeUJhSDhFNjZ1NHZveE90NDZBOUZBeGxEZG9KT25DbU1OWmhlVnVvcTA1bTAxcC1MeHc?oc=5",
+   "source": "여수넷통뉴스",
+   "published": "2026-12-14T07:25:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-14T09:42:36+09:00"
+  },
   {
    "id": "146fc1a37fa1",
    "title": "[DBR]50년의 ‘투자 DNA’… 남들 움츠릴 때 판 키웠다",
@@ -74,6 +86,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-13T10:02:17+09:00"
+  },
+  {
+   "id": "13c735326785",
+   "title": "[여수 AX 전환] ⑥ 여수형 AX, 시민이 체감해야 성공한다",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xLUMzellncWtyTF9XT1RxWUZLNV94MzBZOEhOZVRFNGRWX0xZaGUtTHk1V1dzZEFXSFBPcDl4c19RMkw0TWRDR0NhTzd2SzAwTHNMTXRyWlI4aU5ybWpzUVJXVWV5dw?oc=5",
+   "source": "뉴스탑전남",
+   "published": "2026-12-11T17:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-14T09:42:36+09:00"
   },
   {
    "id": "7c445e9d2275",
@@ -363,6 +387,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-10T19:17:52+09:00"
+  },
+  {
+   "id": "0fbbbb02a40d",
+   "title": "광주 반도체 공장 유치 효과, 여수산단으로 이어질까",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GeUJvMWFuSFVFa19GdHhJc2thajB2SW8xTWpnRUJMR1dSbzZoSlZacF85YXUxanM1NUxTV2MzckllYTZKUmJ0N0g2ZHN6U2w4c3ZCcXVQY1d2Q2x1akhtdzFFcm1McFU?oc=5",
+   "source": "여수신문",
+   "published": "2026-12-10T10:35:56+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-14T09:42:36+09:00"
   },
   {
    "id": "50017ac147de",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:56:33+09:00",
+ "updated": "2026-12-15T03:54:02+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,79 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "5162786e0807",
+   "title": "산건위, 트램 1호선 차로 축소·2030년 개통 질의",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oWURkN3JtQTJYQkg2dXp6M0MxUnNPR1I3eVJEZkFJWUo4NlVCQldWaS1YRlNNZzBfVXczSWdDdm9NQnIzcFJPcHpKQ0VBdWxFT09yeXo5bnJnQXItM2k5QWhyNHViZWRrN2VkbQ?oc=5",
+   "source": "경상일보",
+   "published": "2026-12-15T00:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
+  },
+  {
+   "id": "1c87124ee2af",
+   "title": "여수시의회, 여수산단 위기 극복 위한 국가 지원 촉구",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XeDVRNmNIYW5FNDE5bW1HczhyNG1sNll2a1h0eGhEVENCNlphbzZ6TlJwMmZJaTNkVElKWWdESm1GMEdiVXp1UzY5NEp2UkNqX2dER3FGT1k5c3U1RUlqcXZ0T2htRW1BTmRLUm1FbkZIQQ?oc=5",
+   "source": "웹이코노미",
+   "published": "2026-12-14T21:24:57+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
+  },
+  {
+   "id": "0092fec337b7",
+   "title": "\"울산시, 도시철도 1호선 건설 교통대책 필요\"",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KUTdUSGJSNHVHdEI4SWFrM08tSUJqR0lXZVdxeXBNalZHY193TkY4M0JBdjlHRjUtZWZieUFIMzlxZXdIcjlsZGY5RVdQLXFuVFU2Tlg4dHUxcDRlczJVd0MwZ01adw?oc=5",
+   "source": "울산제일일보",
+   "published": "2026-12-14T20:34:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
+  },
+  {
+   "id": "9cf917074b64",
+   "title": "트램 교통대책부터 교육청 조직개편까지…울산시의회, 보완 주문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sSmRpQ0RYUzhXLUYtdm9NNFNZODFldnYzM1VObnFfd05kODYxX2pwel9KWEp2MzhlNVVPekZaSHkzZE5SNGUwcTVlb05fSHRJR1BJZUh1VU9tM21neGpPSENYZVBfcUJlNXfSAW5BVV95cUxNMUxOSnZ0LTJzcnMzQ0pOaXVDMTdLdHdQZTRDcmpTLVhEVEZuWUFGMEpsdHo2RTV6N1JUSkx5LWs0RFVzeWhZcEFKcEJ4aDRZZEVUaVYyb3lGTUk4ZG9zdTZxUk5xXzl6U1lDNFRWQQ?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "published": "2026-12-14T18:28:30+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단",
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
+  },
+  {
+   "id": "67e0e5e8204a",
+   "title": "여수상의 제3회 여수경제인의 날 개최",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93aWtNdXp5OXg4dEtUQ2FIS2JBdXV4eFo0WHQxZTRVODNLZ085cWszVDFwTzFhWGxNZWY3amhueG80ckVKY1BfVnhaSVRBcWl6azVBNHRDdmh4SGhsallRdHU3SmtxR2VVTUE?oc=5",
+   "source": "여수신문",
+   "published": "2026-12-14T17:43:03+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
+  },
+  {
+   "id": "6c4312d303a0",
+   "title": "여수상의 '경제인의 날' 17일 개최…산업 대전환 모색",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX2RQdkFQTDAyU0otTFRTakJvSVZNTmFnbEwtUGtGR3VTSnVwcUEwSUpZcUJLOXVIbDdHUUNGN3c3T2c1REs1dWdtYV9oMnUyV2R2Q3ZiREh4ZUFoZktYQjdrRjJpSnRVRkFJMTdjVmhqT09jeFd0WtIBeEFVX3lxTFBIX2RQdkFQTDAyU0otTFRTakJvSVZNTmFnbEwtUGtGR3VTSnVwcUEwSUpZcUJLOXVIbDdHUUNGN3c3T2c1REs1dWdtYV9oMnUyV2R2Q3ZiREh4ZUFoZktYQjdrRjJpSnRVRkFJMTdjVmhqT09jeFd0Wg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-14T17:15:01+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
+  },
   {
    "id": "e773713bf31a",
    "title": "여수시 내년 예산 1조4293억 확정…올해보다 521억 감소",
@@ -88,6 +161,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-14T18:56:33+09:00"
+  },
+  {
+   "id": "c3537938b045",
+   "title": "한화·롯데·DL의 여수 석유화학 공동생존 실험...일본의 실패에서 배울 것들",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NM2N1Tm9XcHlnVUNrWGRYNm1Ld3JPd1MwN0VFTGhDRS11cV9MWXhFMWhZX01PZXBaLW5vODVFUGlOWnh1NzN3emRCTjlneGZRWXZOZXZwNkljMmxyLTlqMzIzSy1ndEJ4ckHSAW5BVV95cUxPUXVGTlZleXZSYXBJZm5CZGxidkFOa1VIbzUybDdnd1VydGxiR203UFR0VmNaYmRxemZjWHFTRzlOMUxFS1IzSnVkTW4yQ2R3dlNlby1RNUtFNm1Oa0Y2cFpMcjd6SzBaRjJWaVpxZw?oc=5",
+   "source": "뉴스버스",
+   "published": "2026-12-14T07:53:47+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
   },
   {
    "id": "70a5fbb1cd1d",
@@ -160,6 +245,30 @@
     "여수국가산단"
    ],
    "collected": "2026-12-14T09:42:36+09:00"
+  },
+  {
+   "id": "92c4ac884613",
+   "title": "[여수 AX 전환] ② 여수산단, AX에서 생존 해법 찾는다",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HLTd0Wl9sSXJpOTJiZmpWdVNqZzZZWmxxNnU2cXhZdFB5ODZsNXdpbGZMX3Z6Rm5hSVo2YlJpckFjWjVYeTF3eFJSS05zeHlvY2FJTVYtSmI4dXhDd2wzS0N4Tjl3UQ?oc=5",
+   "source": "뉴스탑전남",
+   "published": "2026-12-11T17:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
+  },
+  {
+   "id": "9c7ec266da1a",
+   "title": "반도체는 광주, 제조AI는 여수",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qM3FmeVI5SkNFR3Rxa08ydkw3MDdWN2NWemJ4VGVqNnBRdzQ1MklHeVhPcEQ1WGh6VGFMYlVlRjRkMFB6UzhQdFd5MGVHNU5mbWRnVHFSRWdRdkt2VHp3Zi0xNGhfZw?oc=5",
+   "source": "뉴스탑전남",
+   "published": "2026-12-11T17:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T03:54:02+09:00"
   },
   {
    "id": "7c445e9d2275",

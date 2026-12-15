@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:54:02+09:00",
+ "updated": "2026-12-15T15:26:27+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,140 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "e662317eb298",
+   "title": "여수시, 신산업 분야 국비 948억 원 확보",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10Tjh6MGRKbG5xdVhsOXpqdlhvMVZLTXRjbW1UczlSV3dqVEVpOEJOcE9wZU5ONTFLSnZNM1hUb2NobURxekhzeG1HN2tVRWg4VVVxLWVuMTB4Y0ZB?oc=5",
+   "source": "전남인터넷신문",
+   "published": "2026-12-15T13:22:58+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "ac242a3fd310",
+   "title": "[지역경제리포트]여수시, 2027년 미래 신산업 국비 948억 원 확보…국가산단 재편",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2b2txY1hZR1VHcndFY0N1RDlhTkc1aDJwQmQyQnhIU2YwOWhJUVhuQ09lZ2hTTDZ6TFk0dW9LN05UOHRkTTJiQ0hTWGZlYWVxYnBIcTY5SldCZklpMmRsTA?oc=5",
+   "source": "NSP통신",
+   "published": "2026-12-15T11:41:21+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단",
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "f453df927e2f",
+   "title": "여수시, 2027년 미래 신산업 육성 위한 국비 948억 원 확보",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hTzdBNF9vNi0xZ2NKVGJwRjdwVW00RmdIUHY4WkZDeHI0RTNlYy1wSktTTERtMFhXcHdTbjJteGoyZzNta1o2RzNVWld5T0FBZkhqUEFfdERUcEExVkNrYWh0UGV5RmF1UnUyY9IBcEFVX3lxTFBfU3FudDhIRy05YUhFbDNmX1R5c2I4YjgzMm5ZeTRNT2psa3hkbURjTmR0VmMxZWJDWnVtNTRjWFhPbmZ2aDBsMmtBS09FdHFNQzdQZXIxUVRycDFKNHRsbDFFQ010MjRfbjRLNnlEVWY?oc=5",
+   "source": "내외뉴스통신",
+   "published": "2026-12-15T11:34:57+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "10882986d5b0",
+   "title": "여수의 산업생태계 바꾼다...종잣돈 948억 확보",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJRGI0TTdxYUFyVUtuVkExNlM4b3Mzc2ZfRnlxM3FrYkJlbHNTc3NsNU1zQTZ1NTdKbm1icE9zaDVuMW1pV0dvbFhqQUl2eFZiYmE5Y0x2SDI4OWotZldxbnNDbDgzN1N4?oc=5",
+   "source": "남해안신문",
+   "published": "2026-12-15T11:32:26+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "0f08630527a6",
+   "title": "여수시의회, ‘여수공항 활주로 연장’·‘여수산단 위기 극복’ 정부 지원 촉구",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tbjU2bk5EVnFqSWpVQjVYSUlBRGIwRUItcHdIRVJpRXRzc21Db1ZlYzduNFFfNzRnR1J6bEFadGdacGdQNW1MUlJObkdwWlVISzBLdFI0UzAwU1piY0M4UlNTMV8tZ2F6MXc?oc=5",
+   "source": "여수신문",
+   "published": "2026-12-15T11:31:09+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "08912780cd59",
+   "title": "여수시, '미래 신산업 육성' 국비 948억 원 확보... 산업구조 대전환 본격화",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRLWoxc3U0TWo3cVVMTWgtVXMyXzJ0VjN5bXg5ZzAzX0tjVm13c2ZNeGQ4b3RvVWVpLWFRUDBGR0Ffekc4cm9ZbmFJNzRzTzNad1JJTU9RVkFIb05Vb1lfOFNkT1NnRWE4WW9jdzUtNEnSAXRBVV95cUxOZ0tMM3lsNzg5clpvZ0RSMFVNdTdrZkdIbHNMUWFJT3dVOExjLVZxREFyaGNhMTFYZTNJWEFsc3lDR0xobDBEbjFrOTJ4Z1VwWGltOWxkN2EyOW1kOHN1dVhkaktlUzVZaVBYcUEtN0c1ejBCcw?oc=5",
+   "source": "뉴스워커",
+   "published": "2026-12-15T11:30:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "8ce8d25533ec",
+   "title": "여수석유화학 산업 구조적 위기...고부가 첨단소재·친환경 산업구조 대전환",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAwTW9ocndvRTNnUWc3ZFRQYmhOTGhSc1Q0eF84SnFJLVhEYkxzRi1BbVpWMElSUXRfQTJBUWl2em5SZw?oc=5",
+   "source": "브레이크뉴스",
+   "published": "2026-12-15T11:28:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "51b5dbffef92",
+   "title": "박숙희 여수시의원, 여수산단 위기 극복 위해 국가 차원 지원 촉구",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91UDVIX2RrM01IcnJZRy1XdS1Sc2V1V2VWQ3hJNy00Ty1sa3pNTnpOSDlmRXAzb0Izc2xzc0EyRENvYzJYejY1b092RjZManY4bm1KWVdaQU55THZiSlU3eg?oc=5",
+   "source": "NSP통신",
+   "published": "2026-12-15T10:22:11+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "ed632634ccd4",
+   "title": "울산시·산단공·SK케미칼, 울산·미포산단 환경정비",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vQlpDazB2aXR3Z1hBSFBTVE5IYklHZE1ZMGVUWEhnWWdYS0E4eDQwTkpUUXNuUUpSMGxaU0pBTTRKOVA3ZHZvcHRrRGFBT1Bx?oc=5",
+   "source": "문화일보",
+   "published": "2026-12-15T09:21:50+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "a9bcd1d77cc8",
+   "title": "울산시의회, 트램 교통혼잡 대책·교육청 조직개편 보완 촉구",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EU3JDN2dWbGx6SDBkRDA2bUUxZVVEZkREUWZ5VkNud1R4c3gtY191TlR5SlhKU0k5dWd1QXM0REJHTDFzZXJULTBiRmFEcEhGamhNTXlybUpscXJZYnlLS2RSWW9fWWowRU8za2lR?oc=5",
+   "source": "울산종합일보",
+   "published": "2026-12-15T09:01:16+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단",
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
+   "id": "488747737193",
+   "title": "여수 내년 예산 1조 4,293억원 확정...여수시의회 회기 마무리",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSQ2ZkYjM1cVBmMGt4aGNvV3RsY1FwSXVEQVFUUjRyWHJ1TmNSTE1xNHR6SDBJazVYa0JzMzdWM2F0UUUtckl0VHUyQjdpWTFWNWljWnR6WEh6czNmY2hLTk5OV3QtUEFJ?oc=5",
+   "source": "남해안신문",
+   "published": "2026-12-15T06:51:27+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
   {
    "id": "5162786e0807",
    "title": "산건위, 트램 1호선 차로 축소·2030년 개통 질의",
@@ -125,6 +259,18 @@
    "collected": "2026-12-14T18:56:33+09:00"
   },
   {
+   "id": "95be0d38067b",
+   "title": "여수시의회 박숙희 의원, “여수산단 위기 극복과 지역경제 회복에 국가가 나서야”",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGLW45cUd6RXhRWmliM0VHUHNSWDREVExOeHYxTHFZZktMTTVUWlJybDdSSnB4ZlJXdmJnaGRYUU9NeGpCQzg3OEc5RmE?oc=5",
+   "source": "시사일보",
+   "published": "2026-12-14T16:52:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
+  },
+  {
    "id": "8a7baac444a3",
    "title": "여수상공회의소, 17일 소노캄 여수서 ‘제3회 여수경제인의 날’ 개최",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wR3VpbHpqQXJLcWVGWXdmQ2h5a2pTSVN1UGxxaHpqN2JyaWJNTkNLUzA1TDdCekkyN0xtcTZQb3hENnNoQUgwODdENGtsZ2FlOUZNNDduRk1BZGN1RmNNWmNhTGlSVFhNVXZ5aVI0U0Vvdw?oc=5",
@@ -149,6 +295,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-12-14T18:56:33+09:00"
+  },
+  {
+   "id": "9c8be5bbb993",
+   "title": "‘샤힌’ 가동 앞둔 에쓰오일, 아람코 정유제품 공급계약 연평균 31% ↓",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQMU5yUktoYl8zb3NCUENSMndpMFp1VGNGZm1SMnpPdk9iQ3BOUzVZc0xFVzFqOXROc0ZNY2FnSkxfMG1xVGtrTUd6eXF5aS12eTBPenVmaVJJZUpVR1dhNG00Y1I1OU1qNzZORlp3?oc=5",
+   "source": "S저널",
+   "published": "2026-12-14T15:48:06+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-15T15:26:27+09:00"
   },
   {
    "id": "90e4a30901bd",

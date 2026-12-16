@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:07:59+09:00",
+ "updated": "2026-12-17T04:23:24+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,18 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "ce3faf45ecda",
+   "title": "울산시의회, 부산·경남은행 합병 중단 촉구 결의안 통과",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUVB0S3ZFWDdiVldrdGJ3SndkbGNjUVFsNlpOWWxtRWxwNnZaQzlSeGtBdTBXRFJGYk8zNGs4RkRRUl9GOEdIWEdVSXZlRjFUMEUwUGpEd2ZEbi1hM1N2UGhmNUVCU0pkNjEzSA?oc=5",
+   "source": "경상일보",
+   "published": "2026-12-17T00:00:03+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단"
+   ],
+   "collected": "2026-12-17T04:23:24+09:00"
+  },
   {
    "id": "076132b8b628",
    "title": "여수~순천 고속도로 건설사업, 국가계획 반영",
@@ -220,6 +232,18 @@
     "온산국가산단"
    ],
    "collected": "2026-12-16T00:58:34+09:00"
+  },
+  {
+   "id": "2dc4538f62a7",
+   "title": "여수∼순천 고속도로 국가계획 반영…2조2천억 투입해 2035년 준공",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtZ2JKMFYwZm4zb0J4Y3o2bDlsOWJ6OVJqY3ZJRXIzTjI5YVNKcUpoNGc0ZGRvdFpsdmk2cTBQX0ptdkJ4RkRnTkh1SkNoUnRIbFE2bnNEMW9EbFptbnJDS2tIblJ1NUdxUXlz?oc=5",
+   "source": "Dosya Haber",
+   "published": "2026-12-15T22:24:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-17T04:23:24+09:00"
   },
   {
    "id": "455946bb5637",

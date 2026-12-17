@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:30:28+09:00",
+ "updated": "2026-12-18T00:42:39+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,32 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "ed187c4e27ba",
+   "title": "울산 온산국가산단, 위험물 화재 예방 강화…소방·기업 협력 간담회",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9MUTJITVZZZlQ2UlE0V21qVktHOTExcUFDNWtfY0ZLVk9FZzRLY0dNdkx6eTJrdkFndUNNOXVqTGZ2SWs?oc=5",
+   "source": "한국공공정책신문",
+   "published": "2026-12-17T23:45:03+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단",
+    "온산국가산업단지",
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-18T00:42:39+09:00"
+  },
+  {
+   "id": "ef3a1095c5e1",
+   "title": "여수소방서, 평여119안전센터 신축공사 준공식 개최",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rVVc1aTBSTXdDVkxqMVo1ZzEwUmNjTEhWZXNwS0hycWRDRzV1eGlUUHQ0bzNLUk8zaG9HREw0RjE1bVEyY3NmeW1LN0lvaEp3Slc2VTN1TnpVdC14T2s2WG5iZnJwUQ?oc=5",
+   "source": "한국미디어뉴스",
+   "published": "2026-12-17T19:10:10+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-18T00:42:39+09:00"
+  },
   {
    "id": "d4ff4473d520",
    "title": "울산 남울주소방서 온산국가산업단지 안전관리협의회 간담회 개최",
@@ -162,6 +188,18 @@
    "collected": "2026-12-17T11:12:29+09:00"
   },
   {
+   "id": "a265b5b9d2cb",
+   "title": "여수산단 플랜트 노동자, 현장 옮길 때마다 받던 건강검진 부담 줄인다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Yk51cF9lMERRNWUzRzJKbU02VWQ4cjkzeHo3aU5TN29qd3k5UkM3VTljNEZVMW1oazFhdFl2UUVfUkZCNVByM2k0bTZYV2ZEM0htVmY1ZkJPNzdTMDdDd2NGcGpWSE42TDctdw?oc=5",
+   "source": "남도방송",
+   "published": "2026-12-17T08:55:10+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-18T00:42:39+09:00"
+  },
+  {
    "id": "01c719e909d5",
    "title": "온산국가산업단지 안전관리협의회 간담회 개최",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nV1ZlWnMxU0hVLU5BdEdkc0pldkYzX0poUTQwaUR1RS1QdTBCU096Qlh3dTM2MjF6UFprTmR0djB1WV96X1V6VVZaVFhLSUFlVlRqNnBTRThIY0QtN001OFB0UzQwR0s1dU1udGZR?oc=5",
@@ -293,6 +331,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-16T18:45:36+09:00"
+  },
+  {
+   "id": "a7d86497bb47",
+   "title": "여수~순천 고속도로 국가계획 반영…25.5㎞ 신설 추진",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUUZNaF9CZlRIZjQ0ajlBOGYtQUlka0x1ckNuLXNja0lCNmVJWS1MTkRZSnNZSzFoZnFmcm1sYmtqY1M4Zl9YY01mTmFieWI3MkdObnIxd0tFenRIUndaeVVxNElEcjlRU2MtaFlRb9IBc0FVX3lxTE85b3ZYNURuMFQtaDBIWER2WTd3QUhLcGl0S2J4c2YxWWNnMnROeTkxaXIyTkI0aXFkc0NxcElYQjlmcWVpN2JfcGFrUC1hdlNWU3ZkenRFQXVvMl9RSU9sbDV3cW1zSm9vWTlDai1YWEp6OVk?oc=5",
+   "source": "여성신문",
+   "published": "2026-12-16T13:51:51+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-18T00:42:39+09:00"
   },
   {
    "id": "0f07211afca8",

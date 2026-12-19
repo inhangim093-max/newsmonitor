@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:41:08+09:00",
+ "updated": "2026-12-19T10:09:29+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,31 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "88dc7296e041",
+   "title": "여수국가산단, 석유화학 중심에서 첨단·친환경 산업 거점으로",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lQXFFd01DamF2Qnk2RlRpdkNIOXkwenR5QlJVUWxjYVRSMTZNU2FvV1k3ckJaQ2MwQ0cxS2dUTDRqZ3BjM0cwNG9qS1p1elA4bF82bw?oc=5",
+   "source": "시사의창",
+   "published": "2026-12-19T08:47:01+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단",
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-19T10:09:29+09:00"
+  },
+  {
+   "id": "b8bce2a9a010",
+   "title": "여수국가산단, 호남권 반도체 산업의 핵심 후방기지로 육성",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwNGpIOExjM1d6eWp1VXRjblRSMmIxVkJsSTdUWm11STVOeTFGdXlzYVlDb1VNZnhNdlV0amNPUHhuZ1otV3ZKS3YwQU9LSFdraUQwZw?oc=5",
+   "source": "시사의창",
+   "published": "2026-12-19T08:46:07+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-19T10:09:29+09:00"
+  },
   {
    "id": "d2202e2cbfd8",
    "title": "여수시, 석유화학산단에서 반도체 핵심소재 공급기지로 산업 전환 모색",
@@ -113,6 +138,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-18T18:20:51+09:00"
+  },
+  {
+   "id": "a307459e377d",
+   "title": "[보도자료] 김민석 국무총리 여수국가산업단지 LG화학공장 방문",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlFPdm1KMFd2WVBOa3RLOHJKSGl2MmRDQnkteXFWTWxQZmFDR1Q3ZUdTQ1RfV242UkdmY0NncENwMUFiZmoyY2pzRU1rV00zbzJfTGhxU195SENWLXZ6VFVqR1U3SUk0WGMwSnl3bnlsaDA1a2EtaXR6R0hDaGlMMldGeE5MOF9mdFNR?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-18T13:40:31+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-19T10:09:29+09:00"
   },
   {
    "id": "8bef9ed281d7",

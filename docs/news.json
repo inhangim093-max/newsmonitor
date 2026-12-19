@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:09:29+09:00",
+ "updated": "2026-12-19T18:00:00+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -28,6 +28,54 @@
  ],
  "articles": [
   {
+   "id": "4dd0034f86f3",
+   "title": "“전남광주 통합의 힘으로 여수경제 봄날이 오도록...”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52VmhmUE04dm4wOU5yN3p0ZlhKWWhId0hWZFZzQ3BmR3NobW9rT05QWHlIMFFlVm5zNlZuRkJxXzBYRk1qTzlSd0ZKaVdnZFh2dlhPTFNkWXlSZlpBSmU0azhkUUthTmI4?oc=5",
+   "source": "남해안신문",
+   "published": "2026-12-19T17:43:13+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-19T18:00:00+09:00"
+  },
+  {
+   "id": "63c61f2d751d",
+   "title": "여수경제인의 날 개최…산단 미래 성장동력·지역 상생 논의",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tT1hUWGkybE5pQmtDX2FzNVgwT2FfR3dCWDBWTVlJdDlBV0pjQTQzNl9nRl9YRUg0YVU4cktBdDlsakJaWTlGQUN6YWlPUjRWeDNzNEY1WlI3RGs2RHdhZGY4bmFHQQ?oc=5",
+   "source": "뉴스탑전남",
+   "published": "2026-12-19T16:11:32+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-19T18:00:00+09:00"
+  },
+  {
+   "id": "badf02194449",
+   "title": "박숙희 여수시의원, “여수산단 위기 극복과 지역경제 회복에 국가가 나서야” > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01Ulhfc29PZTBScFgxSm1nRkpTWDBPVEZITUNYZjYtdF84Z0U4aVVoZFdhN0duT1ZUdzJSSm9sWE0zS191bmI2ZlZWSQ?oc=5",
+   "source": "더코리아",
+   "published": "2026-12-19T13:13:44+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-19T18:00:00+09:00"
+  },
+  {
+   "id": "46c142636e44",
+   "title": "여수시, 2027년 미래 신산업 육성 위한 국비 948억 원 확보 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QZkdYbUVhdHZ4QUoxdUtObWZwMU1rWFo2YlRFN2pBaC1EUUZPS3EzXzFWd3BtNUFsVmRYcml0VElXY3NUZ0R1WHlWcw?oc=5",
+   "source": "더코리아",
+   "published": "2026-12-19T11:23:44+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-19T18:00:00+09:00"
+  },
+  {
    "id": "88dc7296e041",
    "title": "여수국가산단, 석유화학 중심에서 첨단·친환경 산업 거점으로",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lQXFFd01DamF2Qnk2RlRpdkNIOXkwenR5QlJVUWxjYVRSMTZNU2FvV1k3ckJaQ2MwQ0cxS2dUTDRqZ3BjM0cwNG9qS1p1elA4bF82bw?oc=5",
@@ -48,7 +96,8 @@
    "published": "2026-12-19T08:46:07+09:00",
    "summary": "",
    "keywords": [
-    "여수국가산단"
+    "여수국가산단",
+    "여수국가산업단지"
    ],
    "collected": "2026-12-19T10:09:29+09:00"
   },

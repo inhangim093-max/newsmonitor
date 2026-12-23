@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:45:06+09:00",
+ "updated": "2026-12-24T01:27:04+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,19 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "dcac35f84e3f",
+   "title": "울산시, 옥동 군부대 이전·온산산단 이진지구 개발 속도",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTGpTcjN2MFJuMTd0LWZCd2ZqQnUwODVUa3NvNDJvSm00bmg3SDVfeHhGMUNDRUtqR1lJZUdUVnpfYXo2SUtES0loa0xYYjVKaEl6a1FGVlZlRjNNbzVmY09kUTlCamZMRVBDZXpR?oc=5",
+   "source": "울산일보",
+   "published": "2026-12-24T00:02:21+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단",
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-24T01:27:04+09:00"
+  },
   {
    "id": "1362165adc50",
    "title": "여수시, 산업용 전기 지역요금제 도입 반겨",
@@ -137,6 +150,19 @@
     "여수국가산업단지"
    ],
    "collected": "2026-12-23T18:45:06+09:00"
+  },
+  {
+   "id": "985fc2ead690",
+   "title": "여수산단 생명줄 ‘물’…수몰민의 눈물이 산업 동력이 되다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXWTF3LWxLaFN3NHpJc1pYRVUzbVZkNVVzbGdBYVFYOHJMS0ZtbXNxX055RHh6YnE1ZF9XT2wyMzNIa1V0dFFlMUlENFlLeWxEY0VIY3lzS0JqYkRBcWU5cHpsM2NrS2I2ZWc?oc=5",
+   "source": "여수신문",
+   "published": "2026-12-23T11:12:50+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단",
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-24T01:27:04+09:00"
   },
   {
    "id": "97860419a27f",

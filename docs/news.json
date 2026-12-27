@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:20:46+09:00",
+ "updated": "2026-12-27T18:59:07+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -27,6 +27,30 @@
   "여수 적량지구"
  ],
  "articles": [
+  {
+   "id": "44ba4832184b",
+   "title": "[2026년 울산 10대 뉴스] 시정 교체·산업 AI 전환…변화의 기로에 선 울산",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55cmRSMVVhS0Q1a3dYZnRsTGJETGY1U1h6OE9TNVdjV3N4V00zZFpUVkl4ajRvNmNlemIwSFVIMkdjTTJXYmdxRG5YejNqZVFMaEtOUFptbTh4R19kZXZQbGNfRGVqdmkxNkHSAW5BVV95cUxQZE1ZN3FxMmtsYmpuX0Uwd1IxMjdVaTJaWl9YNWROYUp1bHA2RllFR2pyNGFQd2gyYnBUMjlqbmIxdGhZRU9RcjY4emxFREdqT2xIdnFlV0VrRFRfb1NpVGp4S3BNeEJselB2cXpidw?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "published": "2026-12-27T17:12:59+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-27T18:59:07+09:00"
+  },
+  {
+   "id": "b2a078237b34",
+   "title": "여수시, 산업용 전기 지역요금제 도입 반겨… 국가산단 재도약 기대 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yaVJTOFhaNjVwRkVCVHpiOXNxeUkxNkdtRm9kU08weDZ2S0c2R3NNbnk5X1ctVFFQQmpGaHpoV0oyTG9XOGRLWDM3RQ?oc=5",
+   "source": "더코리아",
+   "published": "2026-12-27T12:30:25+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-27T18:59:07+09:00"
+  },
   {
    "id": "58c75d9466f1",
    "title": "주연창 특별시의원, 여수~순천 고속도로 신설 및 광주~순천 구간 선형개량 촉구 > 뉴스",

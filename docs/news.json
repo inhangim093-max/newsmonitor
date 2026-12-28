@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:04:43+09:00",
+ "updated": "2026-12-29T04:55:27+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -28,6 +28,91 @@
  ],
  "articles": [
   {
+   "id": "91bc4f6b394f",
+   "title": "울산 폐기물 차고지서 60대 환경미화원 숨져…끼임 추정",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16UUZaMjBtbHVhSlgwWF83NTdLTld6OXpzRmRUdGNCbE9CaHVlM2F0b0dMcXpoUUdEZnVJYlBMcGpxclRhMkthN0hTdw?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-29T02:18:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
+  },
+  {
+   "id": "8a099d927b4d",
+   "title": "울산서 60대 환경미화원 숨져… 청소차 끼임 추정",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NcWdBU3JERzhEZ3BaUENEZEpfX2xVd3RCSVp3bDRzaElNNzFIaEh3b1VhWjluTFJEMmpMZFVTTUtrTi1VYXNiNnNzVTZnejM5NGlGM1cxSzBfelNKZ3RNS3cwc3Q?oc=5",
+   "source": "한겨레",
+   "published": "2026-12-28T21:13:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
+  },
+  {
+   "id": "215bf8a12512",
+   "title": "울산 폐기물 차고지서 60대 환경미화원 숨져…중대재해법 위반 여부 조사",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CTzNLTGw4UU8tYlhfX2tfUlBPM0NpUVdIRXZ1c1NLSFhTUEFrMDBLM1VNbFRzSm9qVlVOYzV5NzlxVFFfVTh4LUZVTElSakE5VWFxeEZSckctT1E?oc=5",
+   "source": "경기일보",
+   "published": "2026-12-28T21:03:34+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
+  },
+  {
+   "id": "6d83b710927a",
+   "title": "\"직원이 청소차 밑에 쓰러져 있다\"…울산서 60대 환경미화원 참변",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wbGkwWmRaSFdNM21BcURHNmxreFp0ZXlKUDhmLWs0dUZRSVVuQ1VFSFFZZE5Qbm5QR2Z6aDNuZkowRDJuM0FyR0JLaUNXZHNIQ3R6M1pYT0d2cmtCY3NDRV9QLTRzQWNhYjRj0gFwQVVfeXFMTUdqMl82ZHVjTzR3THNRbE9Mc1hBQVoyQjZvUHo1b0ktU25zQi1wWGZ4cGl2Ukt6azBkUS1IRTVlajNPWnRUQ1V4QmlrQlV4ckRKOXYza0E1VTFWUVhzdndSWDYwQlRDSUJsaWszS2JnNA?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-28T20:58:22+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
+  },
+  {
+   "id": "de72139a9198",
+   "title": "[낙동강 최상류, 영풍 석포제련소 반세기] ‘한뿌리’ 온산·석포제련소… 입지 공정에 엇갈린 환경 성적표",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42aXdCZ24zeXp2X3IzZWplbzEyNXEtbDVqeWdQdXpobkNPVkNmWnNWQlFIbUtlVy10WnZSWHdTTXB2dl9pYnhOWDBJYmQwc1B5N1cxRjRuNzI0cTlPTTF5TmxzM20zNjZLX0E?oc=5",
+   "source": "www.hidomin.com",
+   "published": "2026-12-28T20:27:28+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
+  },
+  {
+   "id": "fc847d3c75a6",
+   "title": "울산 온산 산폐물매립장 재추진에 주민 강력 반발",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56cC1jYnprZkhTeUp5ZUh5a1ZRY085cVFZYnpva1RLOW1Da09YQTF2emRwMUZ4Wl9RT1d4NS1lUl84N1VXUkZSc3M3ZGtmYnhxQnloTGtnYmc2ZWZORlctS2xDT3g3b2wydWRKcV9n0gFyQVVfeXFMT3hmS0lkeENMVEV0bDVVRGxlS2JIODFfVTNFYldQSkw4cE93OTVoQjU1STdQcERzaFpNRFZGUG5YU3Jmb3lVcGVfTkJUNlBFZm9Ec1FHNktuM3lQakRJODNkUUkwdnRPbTdheldzQXpXOXdR?oc=5",
+   "source": "울산신문",
+   "published": "2026-12-28T20:15:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지",
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
+  },
+  {
+   "id": "21e7b5d6fc06",
+   "title": "온산읍 화산리에 '산업폐기물매립장' 재추진... 주민 \"농경지·하천오염\" 반발 거세",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVTm1hWU0zNG5UZGNkZDBoSnVIY252XzRjT0sxcUdRVk5qWkctNUp0STBxc01rekgyYnhDSnVuVzBCRTc2RXZ6OUNGdGhRVXh1Qk0xMWUwM24wUEhzUjBjdGlSSTVlQQ?oc=5",
+   "source": "울산제일일보",
+   "published": "2026-12-28T20:10:00+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산업단지"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
+  },
+  {
    "id": "adbc9f37f048",
    "title": "울산서 60대 환경미화원 숨져…청소차 끼임 사고 추정",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93MFlNbktUU2p0bHRla2Y0UFNwNmFscDRjbTlNQjcxci1LbmlEa1RKSHQ2YU9jeDJlWWdCUHd2Nm1QZlIxWVZNSk1mWTkwZGxjSWhiUkxjNTEtS3RodkhoWXJLX0l5ZzZOZWxuWGg1VmtsVnUyRGfSAWZBVV95cUxPdTFud3dwUWNJaU5JaHBjN3dRdmxURGxTcEZrTWZKZVpocXEtbURKcm9CczJncnRYc3lzVjMzdFBWaGNnR0FUVTB0aDVUS3RHR2dEbHBuMzJadmpoMjZ4QWI4QWJua0E?oc=5",
@@ -38,6 +123,18 @@
     "울산 사업장폐기물"
    ],
    "collected": "2026-12-28T20:04:43+09:00"
+  },
+  {
+   "id": "55c9644e4765",
+   "title": "[속보] 또 청소차에…울산서 60대 환경미화원, 청소차 끼임 추정 사고로 사망",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RUEx0VGJTYXNnZnMzQ2VlcERqdTVWb0VfeW9zSmNCZjlaNWFOZTV0dmtfNnhuWHU4c2t4RkVYY1p6M3BDWFVfUnU0RUhoZw?oc=5",
+   "source": "www.dt.co.kr",
+   "published": "2026-12-28T19:39:45+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
   },
   {
    "id": "554b578a267f",
@@ -315,6 +412,18 @@
     "여수국가산단"
    ],
    "collected": "2026-12-25T19:06:35+09:00"
+  },
+  {
+   "id": "622e6f94b4a6",
+   "title": "한문선 여수상의 회장 “여수산단, 감축 아닌 산업전환 필요”",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tdmtrbVRFOHFRNHpUTk5Ja0ZJVmxBQ1U2UkdWRTgxY1R0ZDBPdXNldkpVX3d0U0VhN0NlcFpwZTlYYnRmZENQNTJSdThGSzZjTktURTRHeV9ET3NwRzhLNmI5VUhIUQ?oc=5",
+   "source": "뉴스탑전남",
+   "published": "2026-12-24T17:00:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-29T04:55:27+09:00"
   },
   {
    "id": "4117b7d1d4cb",
@@ -12258,19 +12367,6 @@
     "여수국가산업단지"
    ],
    "collected": "2026-10-07T07:18:24+09:00"
-  },
-  {
-   "id": "33f4bda30f85",
-   "title": "온산국가산단에 배터리 생산시설 건설 추진",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kUEtQNTZmUmQzNmJYZGZnRTdXOEU1cm1KQjVIdWZ4TnpVOU8xbUdUWWlnYXFsenlnQ2MzcmdEby1ielNKVFhVa01DSW82NkFLbWRXOVlKeVFxYllILXZUeVZzZXJkTmdsV01VeEllRXNmZURmUnfSAWZBVV95cUxPVl9iTWhYRmZqSFNUVGU0ZFFQaE5ESE52ZXctUFFWU3ZXWUt5eDRJb05YVkxTalFwd2FVODJHcnNSZlhseHdTSW4tcW5POW5jTjNRN3RRTWdqVGt2a0N1VXdlVENBMHc?oc=5",
-   "source": "동아일보",
-   "published": "2026-09-30T04:30:00+09:00",
-   "summary": "",
-   "keywords": [
-    "온산국가산단",
-    "온산국가산업단지"
-   ],
-   "collected": "2026-10-06T10:39:43+09:00"
   }
  ]
 }

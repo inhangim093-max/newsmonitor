@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:34:46+09:00",
+ "updated": "2026-12-30T19:29:13+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -28,6 +28,78 @@
  ],
  "articles": [
   {
+   "id": "775997e57ef2",
+   "title": "울산 환경뉴스 1위, '내와리 산업폐기물 불법매립 행정대집행'",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nclM0YW9pQUJKX3NpVURFV25NVGJVcTg4NjJfcFNlOVRja3NMZkRFNnE1aEV6VzlkUlZ2eXRTUjczWTQ1T05RdEpEUWs3TDg5TWdpdTNpUDVuYnp2OGdDSE1lby1PLWFrSlRLNzJxLUlmM2VtRS130gF0QVVfeXFMUEM3TmxxYng5enM0SUVUSjNWV20xOUcycFQxYzdMTE1qdGJlU2UxX3ZfOFBFUEZRb0pfZTdXcW8wT2NuaC1MdDAwR0JCYkdlYjkyQ1o4R2VoVzZ5UE1CVUZ1a29IQjlDcFd0eUctaHY1dkxTeHE?oc=5",
+   "source": "OhmyNews",
+   "published": "2026-12-30T16:47:00+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
+  },
+  {
+   "id": "3892140920b9",
+   "title": "여수·대산·울산 석화업계 사업재편 계획 제출, 정부 내년 1분기 지원대책 발표",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SeDBrWDRJWUp5TnpPT1dCX0lLU0gzcmRGZG1JR1duem8waU1SbzZUZGFrN3kyNW9WWDY0Z2o4QnlOMHZFaDhjLUpzNWszbEZVamdBM2xNRm9QNktzRzZGYlNEU25kUTg3OTJEU0NSRGpuQzQ?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-30T12:07:38+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
+  },
+  {
+   "id": "d6b597ec4b5f",
+   "title": "울산환경운동연합, 2026년 10대 환경뉴스 선정…1위 ‘내와리 산업폐기물 불법매립 행정대집행’",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RelluTnh4dHVhMVRyamRHd2JTaDItbnN0bGstdjlJVklFcEhzMUJHYUNqeGp1WjRfVV9nOUxlNlh0RXVZZEtDbGc2YVd2RU42LTVsNnc5ejdHQkNmUjY5WUxOWEQyODVXNmxkQ3JsQTJqaXp6cUZDZktn?oc=5",
+   "source": "로이슈",
+   "published": "2026-12-30T11:53:08+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
+  },
+  {
+   "id": "cd6545ff4179",
+   "title": "산업폐기물에 포위된 삶…울산지역 환경정의를 묻는다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NM2h2dXRSQ1F1ZkZfSnQ3cTVXYy14T2R2cEJPSkdDWThKcnA0NnBON1RxYXQtSmVRSnB3OEZ0ZngzT1piZ0o2UHE4SnhQZ0Mwbk9ybW8taHpoQTZHWGNob2ljMmY5VnBXZWgzVnFlbmdiNnM?oc=5",
+   "source": "울산저널i",
+   "published": "2026-12-30T11:39:57+09:00",
+   "summary": "",
+   "keywords": [
+    "울산 사업장폐기물"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
+  },
+  {
+   "id": "e158bbb046aa",
+   "title": "내년 동남권 경제 2.7% 성장 전망…전국 성장률 밑돌 전망",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12UGY0UHVmX1psdlFWcjVocktzQlltV1RYOVJKaW5EenNKMnNKMTdGMjlGZjV4N0VKTDRYSmJVa0w3a0pvUUNBWXJ0alBoXzBEX0E?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-30T09:47:35+09:00",
+   "summary": "",
+   "keywords": [
+    "온산국가산단"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
+  },
+  {
+   "id": "93befcf8ea4d",
+   "title": "여수 석유화학, ‘감산 이후’를 설계해야 산다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XWEdZbXV1ZUdJTVVncWhVTlIxWFlLcUxTRm9FSHBnVzZ1WkUzeXplTmczYWMxNmdBSTRCcGhFdk1nWjRpMVU2cjB3TnRlSlNoNkxfb0lPYXdZSm52ak1LNTJzSUhKYkNv?oc=5",
+   "source": "남해안신문",
+   "published": "2026-12-30T08:49:59+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
+  },
+  {
    "id": "56effc1a668d",
    "title": "조선 훈풍에 자동차·석유화학 반등…울산 주력산업 회복 기대",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JVXVZQTR4dEZCUE4wZWtaazl6WGs1aG9JS0xsRmFqQ2dGWVo2TnVKV3dvT0NMX1JLSlFaOWlpakZOTURUeWc0QlNOUzRDYUUtR1NKUk1NSHRUemdmR2ctekNyS01Yd3VGNnfSAW5BVV95cUxPRXpTMnVySHRtM0ZBakxWdV9pOVpya3FFdTVuYlRZdWpDRVdXS0s5S2ZzbHpnQkNYMTlpSlJNM3VMd3NkQlRqeWgtSG5ZNURlUE1ac0lMRjhqZU9oRm1KS252NlQ2Z1pwX1RrRV9wQQ?oc=5",
@@ -50,6 +122,18 @@
     "여수국가산업단지"
    ],
    "collected": "2026-12-29T19:41:35+09:00"
+  },
+  {
+   "id": "1f115f427b1a",
+   "title": "서영학 여수시장, 산단 반도체 연관기업 방문…\"화학 소재 기술, 반도체 분야 전환\"",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYdENUOVpseXFpdUkzWS1wTzlHZjAtVnE3Y195dnpLVlBUTi1wOEFQVWpLSVN4YzJySWpONzhYSHotTUk3Y3puSnA2WTN5N0QyQ2ZxdFZuODc0Sml6dVh6WUI1YlpYRmM5MEx3?oc=5",
+   "source": "프레시안",
+   "published": "2026-12-29T16:24:12+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
   },
   {
    "id": "d85a18790bef",
@@ -608,6 +692,18 @@
    "collected": "2026-12-24T19:00:22+09:00"
   },
   {
+   "id": "a7cf82b214d5",
+   "title": "‘6천명 인구’, 여수율촌 택지개발 본격 시동",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rMDNqZGlwNXVWNzVZc1hjOGtKTkxXdXk3aUtMYzNSbGt6Y0J3MGhqVkVFaG5CYWdPMWROak9vQ1JtZU01a0RhV0lYRFgyYnRpM3RYcHNJSWh0TTdWUW1QYkczR291RmNx?oc=5",
+   "source": "남해안신문",
+   "published": "2026-12-24T11:23:50+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
+  },
+  {
    "id": "23b7cb9ae691",
    "title": "여수 율촌지구 택지개발 본격화…2740가구 배후도시 조성",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56aW1iaHhnNlFxZVhZMkQtbTJCSndQc2NTZHFseG9pS1VmQldXVEFJUzB5N3JTU0RQaURkZzBOa3g5UWl6bEVqWDdpd2FYWjJsY25DTE40TTZFY2NkN1VmYtIBeEFVX3lxTFA1RWlRVU9qTHByQXdMUGdrNWtVYURFT29tLUswVl9aNC1ucGlRbWIwUTVXV2hmNXREZ2hIYXZ4bDNqcThCbnJHQ1BkYVhFSnl3bW5XRDVTREVzM2FVdTVwT1pIbGdVVlcwcWdEdzFtd0VnSEk5c0NEMA?oc=5",
@@ -655,6 +751,18 @@
     "온산국가산업단지"
    ],
    "collected": "2026-12-24T01:27:04+09:00"
+  },
+  {
+   "id": "576b049ea0b8",
+   "title": "여수시, 산업용 전기 지역요금제 도입 반겨… 국가산단 재도약 기대",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0teGVDN3lUT3pQa2dENmM0RHQtNE0xdFJCVjI3TlJXaDZRdWVVTHBuMGhZXzlFdlNWSGR4aGNJUmZjU2Q3MG91X3BMSXBldkJaVHRyaWlLOGRvNENMcXRUTTVvX1JYMVlqa1cydFJR?oc=5",
+   "source": "https://www.theleader.co.kr/",
+   "published": "2026-12-23T21:05:47+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단"
+   ],
+   "collected": "2026-12-30T19:29:13+09:00"
   },
   {
    "id": "349752d71d11",
@@ -12096,31 +12204,6 @@
    "summary": "",
    "keywords": [
     "울산 사업장폐기물"
-   ],
-   "collected": "2026-10-06T10:39:43+09:00"
-  },
-  {
-   "id": "b766355f8638",
-   "title": "울산 동구, '파업 갈등' 폐기물업체 노사정 대화의 장 마련",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBscmxKQ2REWE02QnpkRF9oQXlsQUt0Q2FaajFlT3FEZGxYclVCb3dTRnJUT3JaeDV0RXhFc3Vad2xDc241WEtxNWVqQW5hX0k1THfSAVdBVV95cUxPQ2RTUGhHZGo0U0pYNnk0OWVFUXV6UFlkYjhZaXF2LXhyZGRPN3FyRlBCYkFkcldxWVJEblE3SDF6SHFSckgtelc3dmFrNmVTS09DT0dLNE0?oc=5",
-   "source": "뉴스1",
-   "published": "2026-10-01T17:05:50+09:00",
-   "summary": "",
-   "keywords": [
-    "울산 사업장폐기물"
-   ],
-   "collected": "2026-10-06T10:39:43+09:00"
-  },
-  {
-   "id": "dc54a8552091",
-   "title": "[산업 Pick] 효성티앤씨·현대제철·고려아연, 친환경·상생·지역 사회공헌",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NEFJVEo1NmRkeTB2LVByd2M5bmE2M1BUOVI5Mm9FNjZqY1JGbUxITEJqQThZZ1g2UVpubVM0MjR4OHZMZlM0X3lQelhTSWdROXNRTnRRN1JTeE1RbkZ4SUtfQXBvTU9taFhv?oc=5",
-   "source": "라이센스뉴스",
-   "published": "2026-10-01T14:30:00+09:00",
-   "summary": "",
-   "keywords": [
-    "온산국가산업단지",
-    "온산국가산단"
    ],
    "collected": "2026-10-06T10:39:43+09:00"
   }

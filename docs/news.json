@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:03:02+09:00",
+ "updated": "2026-12-30T11:34:46+09:00",
  "groups": [
   {
    "name": "울산 · 온산",
@@ -424,6 +424,19 @@
     "온산국가산업단지"
    ],
    "collected": "2026-12-28T20:04:43+09:00"
+  },
+  {
+   "id": "b6a82ccb28f9",
+   "title": "[신년인터뷰] 서영학 여수시장 \"석유화학 위기 넘어 산업 대전환\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvQzRsNWIzM1JRcTFpX1ZSdWNBX0pMM0xpaWtCR1lOUWlnLWRkNEhNaXY0cnpxaDhHdERubGhXRVE3VnJzZTB2c2lGbjFHenFiQ01McFg5RUl5ZVnSAWBBVV95cUxQcHVSQ1BYODJkWmlCT0gxaUdBdy1EN20zZHkyYnhSVUlBY3JneGY0YWFnRWlMdEFIZFRzYlZaZmVTbWU3NW85cjBONVlIU2M4aTZTM0FFU0dZMFQxcmdjVFA?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-28T11:19:00+09:00",
+   "summary": "",
+   "keywords": [
+    "여수국가산단",
+    "여수국가산업단지"
+   ],
+   "collected": "2026-12-30T11:34:46+09:00"
   },
   {
    "id": "62fe97a2eaf7",
@@ -12108,30 +12121,6 @@
    "keywords": [
     "온산국가산업단지",
     "온산국가산단"
-   ],
-   "collected": "2026-10-06T10:39:43+09:00"
-  },
-  {
-   "id": "19462446885d",
-   "title": "10월 국내 아연 판매價 톤당 602.1만 원, 전월比 소폭 인상",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92WFNvRFJZZ3pnRGdfbW9fR0RaaWJFand4Wm51ZklmV2w0REFEUU1hNXVoWjNCajhnaV9IYzVCTVB6SUVoWXdXX0ZuVmtuNmk1blgzQ1NLb2JWUjRKanhxalVhQnJMWXppVGc?oc=5",
-   "source": "철강금속신문",
-   "published": "2026-10-01T10:37:33+09:00",
-   "summary": "",
-   "keywords": [
-    "온산국가산단"
-   ],
-   "collected": "2026-10-07T12:17:41+09:00"
-  },
-  {
-   "id": "600060d27208",
-   "title": "광양만권 이차전지 특화단지 지정…여수산단 ‘속빈 강정’ 우려",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4cGRfZEJLREFkWXN6SDFPTVFmbjFwVkstcjMtc21Edjk3d01hblZyTHN2NGczOXNEVHFFRXZYanZmellBajBiMWhrTGxMOVdpZDI2QkxWbUN0WUdiNmM3dzhQWmlrdDQ?oc=5",
-   "source": "여수신문",
-   "published": "2026-10-01T10:21:50+09:00",
-   "summary": "",
-   "keywords": [
-    "여수국가산단"
    ],
    "collected": "2026-10-06T10:39:43+09:00"
   }
